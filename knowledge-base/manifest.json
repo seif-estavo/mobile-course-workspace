@@ -1,0 +1,4214 @@
+{
+  "page_numbering": "physical PDF pages, 1-based",
+  "sources": [
+    {
+      "id": "L1",
+      "path": "lecs/Lec1-Module_1_Intro_to_Mobile_Programming.pdf",
+      "pages": 28,
+      "sha256": "81bc1a8e71839060039dce59ae13316ca06e587627117a40c43f3612e38b6f3e",
+      "extraction": "sources/L1.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "COURSE LOGISTICS | How this course is structured and graded | Lectures: Tuesdays · Labs/Tutorials: Wednesdays & TBD",
+          "characters": 1037
+        },
+        {
+          "pdf_page": 4,
+          "heading": "LECTURE RULES | Code of Conduct | No Eating or Snacks Punctuality Matters No Side Conversations",
+          "characters": 2172
+        },
+        {
+          "pdf_page": 5,
+          "heading": "COURSE ROADMAP | Everything we'll cover, module by module | Introduction to Mobile Programming Mobile Tech: Internet, WiFi, WiFi Direct & Bluetooth",
+          "characters": 4430
+        },
+        {
+          "pdf_page": 6,
+          "heading": "INTRO TO FLUTTER · LECTURE 1 | From Feature Phones to Flutter | The Evolution of Mobile App Development",
+          "characters": 453
+        },
+        {
+          "pdf_page": 7,
+          "heading": "THIS LECTURE | What we'll cover today | From the history of mobile computing to the course you're about to take",
+          "characters": 1368
+        },
+        {
+          "pdf_page": 8,
+          "heading": "HISTORY · ACT 1 | Before \"smartphones\" existed | Pocket computing started almost a decade before the iPhone",
+          "characters": 1233
+        },
+        {
+          "pdf_page": 9,
+          "heading": "HISTORY · ACT 2 | The first smartphone OS wars (2000–2007) | Three platforms defined \"smart\" phones before Apple and Google arrived",
+          "characters": 1386
+        },
+        {
+          "pdf_page": 10,
+          "heading": "HISTORY · ACT 3 | 2007–2008: the Big Bang | Two launches that reset the entire industry within eighteen months",
+          "characters": 1913
+        },
+        {
+          "pdf_page": 11,
+          "heading": "HISTORY · POSTMORTEMS | Why did they lose? A quick postmortem | Each platform had a real strength — and a fatal, specific weakness",
+          "characters": 2459
+        },
+        {
+          "pdf_page": 12,
+          "heading": "HISTORY · WHERE WE LANDED | The platforms we build for today | A much smaller, much more concentrated field than fifteen years ago",
+          "characters": 1262
+        },
+        {
+          "pdf_page": 13,
+          "heading": "HISTORY · DEVICES UP CLOSE | Not just phones — and not without limits | The same mobile OS runs across many device types, each with real hardware capabilities and constraints",
+          "characters": 1185
+        },
+        {
+          "pdf_page": 14,
+          "heading": "NATIVE VS. CROSS-PLATFORM VS. HYBRID· 2 | Different ways to build a mobile app | Every app you've used was built one of these different ways",
+          "characters": 2160
+        },
+        {
+          "pdf_page": 15,
+          "heading": "NATIVE VS. CROSS-PLATFORM · 2 | Native, platform by platform | Each OS vendor defines its own language, IDE, and UI toolkit",
+          "characters": 1001
+        },
+        {
+          "pdf_page": 16,
+          "heading": "NATIVE VS. CROSS-PLATFORM · 3 | How a native app is structured | Two platforms, two separate technology stacks, built and shipped independently",
+          "characters": 1039
+        },
+        {
+          "pdf_page": 17,
+          "heading": "NATIVE VS. CROSS-PLATFORM · 4 | The cross-platform idea | One shared codebase, compiled or bridged out to many targets",
+          "characters": 556
+        },
+        {
+          "pdf_page": 18,
+          "heading": "NATIVE VS. CROSS-PLATFORM · 5 | The cross-platform landscape | Several frameworks let one codebase reach multiple platforms",
+          "characters": 956
+        },
+        {
+          "pdf_page": 19,
+          "heading": "NATIVE VS. CROSS-PLATFORM · 6 | Not all cross-platform tools work the same way | Three architectural categories, from thinnest to deepest sharing",
+          "characters": 2014
+        },
+        {
+          "pdf_page": 20,
+          "heading": "PROFESSIONAL PRACTICE | Before you write a line of code: version control | Git isn't optional tooling — it's part of how professional mobile teams actually work",
+          "characters": 2138
+        },
+        {
+          "pdf_page": 21,
+          "heading": "WHY FLUTTER · 1 | Flutter | A brief history of the framework this course is built around",
+          "characters": 1067
+        },
+        {
+          "pdf_page": 22,
+          "heading": "WHY FLUTTER · 2 | How Flutter actually renders a screen | From your Dart code down to real pixels — no OEM UI widgets involved",
+          "characters": 883
+        },
+        {
+          "pdf_page": 23,
+          "heading": "WHY FLUTTER · 3 | So why Flutter, specifically? | What sets it apart from the other categories we just compared",
+          "characters": 1495
+        },
+        {
+          "pdf_page": 24,
+          "heading": "When using Flutter, What that means in practice | 90% | • One bug fix, applied once, ships to iOS, Android,",
+          "characters": 1429
+        },
+        {
+          "pdf_page": 25,
+          "heading": "WHY FLUTTER · 4 | One codebase, way more than mobile | Flutter compiles the same Dart codebase to targets far beyond phones",
+          "characters": 923
+        },
+        {
+          "pdf_page": 26,
+          "heading": "DEVICE CAPABILITIES | What makes a phone more than a small computer | Mobile Sensors are what let mobile apps sense and react to the physical world — a theme we return to in Week 7",
+          "characters": 1761
+        },
+        {
+          "pdf_page": 27,
+          "heading": "Where we go from here | This course starts from Dart fundamentals and builds up to production-ready Flutter apps | 01 02 03 04",
+          "characters": 491
+        },
+        {
+          "pdf_page": 28,
+          "heading": "RECAP | Module 1 in one page | Keep this as a quick reference for the rest of the course",
+          "characters": 1135
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "path": "lecs/Lec2-Module_2_Dart_Fundamentals.pdf",
+      "pages": 24,
+      "sha256": "599df5ba921f8c31832641d7df10ffb5ed071ad70b76ed6062419e4d3264594f",
+      "extraction": "sources/L2.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 2 · MOBILE PROGRAMMING | Dart Fundamentals & | Introduction to Flutter",
+          "characters": 490
+        },
+        {
+          "pdf_page": 4,
+          "heading": "THIS LECTURE | What we'll cover | Two halves: the language, then the framework built on top of it",
+          "characters": 1148
+        },
+        {
+          "pdf_page": 5,
+          "heading": "LEARNING OBJECTIVES | By the end of this lecture, you should be able to... | Read and write core Dart Explain Flutter's architecture",
+          "characters": 995
+        },
+        {
+          "pdf_page": 6,
+          "heading": "DART FUNDAMENTALS · HISTORY | A short history of Dart | Dart didn't start out as Flutter's language — it found that purpose along the way",
+          "characters": 2491
+        },
+        {
+          "pdf_page": 7,
+          "heading": "DART FUNDAMENTALS · 1 | Characteristics of Dart | Six traits that explain how Dart code behaves — and why Flutter chose it",
+          "characters": 1789
+        },
+        {
+          "pdf_page": 8,
+          "heading": "DART FUNDAMENTALS · 2 | Dart vs. a language you already know | Recognize Dart's syntax by anchoring it to a language you've already used",
+          "characters": 1498
+        },
+        {
+          "pdf_page": 9,
+          "heading": "DART FUNDAMENTALS · 2B | Dart's built-in data types | Everything in Dart is an object — even a number — but these are the types you'll use constantly",
+          "characters": 1550
+        },
+        {
+          "pdf_page": 10,
+          "heading": "DART FUNDAMENTALS · 2 | Variables & types | Dart is statically typed, but type inference means you rarely have to write the type yourself",
+          "characters": 1691
+        },
+        {
+          "pdf_page": 11,
+          "heading": "DART FUNDAMENTALS · 5 | Object, dynamic, void & Runes | The special types that do not fit the everyday int / String / bool set",
+          "characters": 1800
+        },
+        {
+          "pdf_page": 12,
+          "heading": "DART FUNDAMENTALS · 6 | Enums & Records | Two small tools for modelling fixed sets of values and grouped values",
+          "characters": 1812
+        },
+        {
+          "pdf_page": 13,
+          "heading": "DART FUNDAMENTALS · 7 | Dart operators | The symbols that do the work — most look familiar, a few are distinctly Dart",
+          "characters": 2514
+        },
+        {
+          "pdf_page": 14,
+          "heading": "DART FUNDAMENTALS · 3 | Null safety: the question mark that saves you | Every type is non-nullable by default — you must opt in to allowing null",
+          "characters": 687
+        },
+        {
+          "pdf_page": 15,
+          "heading": "DART FUNDAMENTALS · 4 | Functions | Positional, named, optional, and default parameters — and a shorthand for one-line bodies",
+          "characters": 1485
+        },
+        {
+          "pdf_page": 16,
+          "heading": "DART FUNDAMENTALS · 8 | Functions as values: anonymous & arrow functions | Functions aren't just declarations — store them, pass them, return them, exactly like Flutter callbacks",
+          "characters": 1299
+        },
+        {
+          "pdf_page": 17,
+          "heading": "DART FUNDAMENTALS · 5 | Classes & objects | Dart is fully object-oriented — every value, even a number, is an object",
+          "characters": 875
+        },
+        {
+          "pdf_page": 18,
+          "heading": "DART FUNDAMENTALS · 6 | Inheritance, abstract classes & mixins | How Dart shares behavior across classes — the same tools Flutter's widget classes use",
+          "characters": 814
+        },
+        {
+          "pdf_page": 19,
+          "heading": "DART F U N D A M E N T A L S · 11 | Mixins in practice | One capability, reused across unrelated classes — without a shared parent",
+          "characters": 1560
+        },
+        {
+          "pdf_page": 20,
+          "heading": "DART FUNDAMENTALS · 14 | Interfaces: implements vs. extends vs. with | Dart has no separate interface keyword — every class already defines one",
+          "characters": 1964
+        },
+        {
+          "pdf_page": 21,
+          "heading": "DART FUNDAMENTALS · 6B | Generics: the <T> you've already been typing | Every List<String> and Map<String, dynamic> so far has been a generic type — here's what that actually means",
+          "characters": 1063
+        },
+        {
+          "pdf_page": 22,
+          "heading": "DART FUNDAMENTALS · 7 | Collections & control flow | List, Map, and Set — plus the loops and conditionals you'll use constantly",
+          "characters": 1806
+        },
+        {
+          "pdf_page": 23,
+          "heading": "DART FUNDAMENTALS · RECAP | Dart in one page | Keep this as a quick reference for the rest of the course",
+          "characters": 1359
+        },
+        {
+          "pdf_page": 24,
+          "heading": "DART FUNDAMENTALS · TOOLS | Dart commands you'll actually use | The Dart SDK ships a command-line tool — this is your reference for the terminal",
+          "characters": 1413
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "path": "lecs/Lec3-Module_3_Flutter_UI_Lifecycle_Navigation.pdf",
+      "pages": 59,
+      "sha256": "cb7851938359571c283f3fd5c3ea02210821718b4ec82480986d2f8bf18f7f7e",
+      "extraction": "sources/L3.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 3 · MOBILE PROGRAMMING | Flutter: UI, Widget Lifecycle & | Navigation",
+          "characters": 760
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 3 | The roadmap: seven connected parts | From your first running app, to how Flutter works inside, to the screens and flows every capstone needs",
+          "characters": 2292
+        },
+        {
+          "pdf_page": 5,
+          "heading": "PART 1 | Introduction to Flutter | What Flutter is, where it came from, and your first project running on a virtual device.",
+          "characters": 477
+        },
+        {
+          "pdf_page": 6,
+          "heading": "Flutter is a declarative, | multi-platform UI framework | written in Dart",
+          "characters": 240
+        },
+        {
+          "pdf_page": 7,
+          "heading": "INTRODUCTION TO FLUTTER · 1 | A short history of Flutter | From an internal Chrome experiment to a multi-platform framework in about a decade",
+          "characters": 1796
+        },
+        {
+          "pdf_page": 8,
+          "heading": "INTRODUCTION TO FLUTTER · 2 | Dart vs. Flutter: the distinction that matters | One is the language you speak. The other is the toolkit you build with.",
+          "characters": 1075
+        },
+        {
+          "pdf_page": 9,
+          "heading": "INTRODUCTION TO FLUTTER · 3 | Characteristics of Flutter | Six traits that explain how Flutter behaves — and why teams choose it",
+          "characters": 1556
+        },
+        {
+          "pdf_page": 10,
+          "heading": "GETTING STARTED · 1 | Setting up your environment | Two ways to get hands-on: a full local install, or an instant browser-based IDE",
+          "characters": 1811
+        },
+        {
+          "pdf_page": 11,
+          "heading": "GETTING STARTED · 2 | Flutter release channels & versioning | Four channels, one rule for this course: everyone builds on the same stable version",
+          "characters": 1141
+        },
+        {
+          "pdf_page": 12,
+          "heading": "GETTING STARTED · 3 | Creating your first Flutter project | In Android Studio: three clicks from empty to a runnable project",
+          "characters": 1046
+        },
+        {
+          "pdf_page": 13,
+          "heading": "GETTING STARTED · 4 | Finding your way around the project | Switch from \"Android\" view to \"Project\" view to see the real file layout",
+          "characters": 927
+        },
+        {
+          "pdf_page": 14,
+          "heading": "GETTING STARTED · 5 | Running your app on a virtual device | Pick a device, hit run, and watch hot reload in action",
+          "characters": 1124
+        },
+        {
+          "pdf_page": 15,
+          "heading": "GETTING STARTED · 6 | Flutter commands you'll actually use | flutter wraps the Dart tool and adds everything specific to building an app",
+          "characters": 1641
+        },
+        {
+          "pdf_page": 16,
+          "heading": "GETTING STARTED · 7 | Code walkthrough: your first app (1/2) | Every Flutter app starts the same way — main() calls runApp()",
+          "characters": 705
+        },
+        {
+          "pdf_page": 17,
+          "heading": "GETTING STARTED · 8 | Code walkthrough: your first app (2/2) | A StatefulWidget splits into two classes — the widget, and its State",
+          "characters": 939
+        },
+        {
+          "pdf_page": 18,
+          "heading": "PART 2 | Flutter architecture: | how it really works",
+          "characters": 474
+        },
+        {
+          "pdf_page": 19,
+          "heading": "ARCHITECTURE · 1 | The official layer diagram, component by component | As published on https://docs.flutter.dev/resources/architectural-overview",
+          "characters": 3249
+        },
+        {
+          "pdf_page": 20,
+          "heading": "Development → JIT → Hot Reload | COMPILATION · 1 | Production → AOT → Native machine code",
+          "characters": 1853
+        },
+        {
+          "pdf_page": 21,
+          "heading": "COMPILATION · 2 | Hot reload, hot restart, full rebuild | JIT makes the first two possible — knowing which to use saves you from \"my change didn't show up\"",
+          "characters": 1534
+        },
+        {
+          "pdf_page": 22,
+          "heading": "ARCHITECTURE · | From tap on the icon to the first frame | What happens before your first build() runs",
+          "characters": 1604
+        },
+        {
+          "pdf_page": 23,
+          "heading": "PART 3 | Widgets, trees | & rendering",
+          "characters": 513
+        },
+        {
+          "pdf_page": 24,
+          "heading": "Widget is the building block of | every screen. | It is a Class that is used to construct UI",
+          "characters": 595
+        },
+        {
+          "pdf_page": 25,
+          "heading": "WIDGETS · 1 | Everything is a widget | In Flutter, almost everything is a widget — even the things you can't see",
+          "characters": 1493
+        },
+        {
+          "pdf_page": 26,
+          "heading": "WIDGETS · 2 | Stateless vs. Stateful widgets | The single most important distinction in every Flutter screen you'll build",
+          "characters": 1361
+        },
+        {
+          "pdf_page": 27,
+          "heading": "WIDGETS · 3 | By state: Stateless vs Stateful | The first question for any widget you write: does it own data that changes over time?",
+          "characters": 2332
+        },
+        {
+          "pdf_page": 28,
+          "heading": "WIDGETS · 4 | StatelessWidget in action | A widget whose output depends only on the values it was given",
+          "characters": 1493
+        },
+        {
+          "pdf_page": 29,
+          "heading": "WIDGETS · 5 | The build method & its BuildContext | Every widget overrides build() — here's what it returns, and what that one parameter actually is",
+          "characters": 2251
+        },
+        {
+          "pdf_page": 30,
+          "heading": "WIDGET CLASSIFICATION · 2 | By purpose: the widget catalogue | How the official catalogue (https://docs.flutter.dev/ui/widgets) groups widgets — learn the groups, look up the members",
+          "characters": 1478
+        },
+        {
+          "pdf_page": 31,
+          "heading": "TREES · 1 | Why three trees? Each has one job | Cheap things are thrown away; expensive things are kept and updated",
+          "characters": 1489
+        },
+        {
+          "pdf_page": 32,
+          "heading": "TREES · 2 | Seeing the widget tree for real: Flutter Inspector | A DevTools panel that shows your actual, running widget tree, live",
+          "characters": 955
+        },
+        {
+          "pdf_page": 33,
+          "heading": "RENDERING · | Common layout errors you will definitely see | Each one is the constraints rule being broken — and each has a standard fix",
+          "characters": 2797
+        },
+        {
+          "pdf_page": 34,
+          "heading": "PART 4 | Building the UI | Describing screens declaratively, arranging them with layout widgets, styling them with a",
+          "characters": 476
+        },
+        {
+          "pdf_page": 35,
+          "heading": "UI STYLES · 1 | Declarative vs. imperative UI | The single biggest mental shift when moving from classic Android/iOS to Flutter",
+          "characters": 1314
+        },
+        {
+          "pdf_page": 36,
+          "heading": "UI STYLES · 2 | The same counter, two styles | Left: Flutter, declarative. Right: classic Android (Java), imperative.",
+          "characters": 1799
+        },
+        {
+          "pdf_page": 37,
+          "heading": "UI DESIGN · 1 | The core widgets you'll use constantly | Six families cover most everyday screens",
+          "characters": 1345
+        },
+        {
+          "pdf_page": 38,
+          "heading": "UI DESIGN · 2 | Anatomy of a screen: Scaffold | The Material layout skeleton — each slot takes a widget",
+          "characters": 3012
+        },
+        {
+          "pdf_page": 39,
+          "heading": "LAYOUT · 1 | Three families of layout widget | Flutter's layout catalogue is organised by how many children a widget arranges",
+          "characters": 1663
+        },
+        {
+          "pdf_page": 40,
+          "heading": "LAYOUT · 2 | Row & Column: axes and sharing space | mainAxisAlignment, crossAxisAlignment, and how Expanded divides what's left",
+          "characters": 1516
+        },
+        {
+          "pdf_page": 41,
+          "heading": "LAYOUT · 3 | Container: the all-in-one box | Sizing, spacing, color and decoration in one widget — convenient, but not the default choice",
+          "characters": 2742
+        },
+        {
+          "pdf_page": 42,
+          "heading": "LAYOUT · 4 | Padding & EdgeInsets | Padding adds space inside a widget's boundary — EdgeInsets says how much, and on which sides",
+          "characters": 2014
+        },
+        {
+          "pdf_page": 43,
+          "heading": "LAYOUT · 5 | SizedBox: fixed size and simple spacing | An invisible box of a given size — the go-to way to put a gap between widgets",
+          "characters": 2011
+        },
+        {
+          "pdf_page": 44,
+          "heading": "LAYOUT · 6 | Card: a ready-made Material surface | A rounded, shadowed container — wrap it around content that should look \"raised\" off the page",
+          "characters": 2767
+        },
+        {
+          "pdf_page": 45,
+          "heading": "FIRST SCREEN · 1 | Widgets we'll try today | Eight widgets that build almost every beginner screen — and the properties we will use on each",
+          "characters": 1453
+        },
+        {
+          "pdf_page": 46,
+          "heading": "FIRST SCREEN · 2 | The screen we'll build today | Every widget on the list is visible here — connect what you see to the code that follows",
+          "characters": 1334
+        },
+        {
+          "pdf_page": 47,
+          "heading": "FIRST SCREEN · 3 | Sample code: the screen we'll build | Read it inside-out: every widget from the previous slide appears exactly once",
+          "characters": 2548
+        },
+        {
+          "pdf_page": 48,
+          "heading": "THEMING · 1 | Theming your app: ThemeData | Define colours and text styles once — every widget reads them automatically",
+          "characters": 1535
+        },
+        {
+          "pdf_page": 49,
+          "heading": "THEMING · 2 | What's inside a theme: colour roles & the type scale | Use roles, not raw colours — so the same code looks right in light and dark",
+          "characters": 2154
+        },
+        {
+          "pdf_page": 50,
+          "heading": "THEMING · 3 | Light, dark — and letting the user choose | ThemeMode decides which theme is active; changing it at runtime is one rebuild",
+          "characters": 2227
+        },
+        {
+          "pdf_page": 51,
+          "heading": "THEMING · 4 | Using the theme well | Read from the theme, customise components centrally, override locally when you must",
+          "characters": 2219
+        },
+        {
+          "pdf_page": 52,
+          "heading": "PART 7 | Navigation | Moving between screens, passing data both ways, guarding routes — and choosing",
+          "characters": 435
+        },
+        {
+          "pdf_page": 53,
+          "heading": "NAVIGATION · 1 | Why navigation deserves a whole topic | Real apps are many screens — and users expect them to behave predictably",
+          "characters": 1182
+        },
+        {
+          "pdf_page": 54,
+          "heading": "NAVIGATION · 2 Lifecycle link: push mounts the new screen's State; | pop disposes it. The screen underneath is not | The Navigator is a stack of routes disposed and initState doesn't re-run when you",
+          "characters": 2963
+        },
+        {
+          "pdf_page": 55,
+          "heading": "NAVIGATION · 3 | Navigator methods you will actually use | Choosing the right one fixes most \"back button goes to the wrong place\" bugs",
+          "characters": 1649
+        },
+        {
+          "pdf_page": 56,
+          "heading": "NAVIGATION · 4 | Named routes — and why Flutter no longer recommends them | Readable string names, but real limits once an app grows",
+          "characters": 1666
+        },
+        {
+          "pdf_page": 57,
+          "heading": "NAVIGATION · 5 | go_router: URL-based routing | The Flutter team's routing package — routes are paths, like a website",
+          "characters": 1702
+        },
+        {
+          "pdf_page": 58,
+          "heading": "NAVIGATION · 6 | go_router: go vs push, and an auth guard | go replaces the stack to match the URL · push adds on top · redirect protects routes",
+          "characters": 2503
+        },
+        {
+          "pdf_page": 59,
+          "heading": "WRAP-UP · 3 | Key takeaways | The ideas to carry into your capstone",
+          "characters": 1453
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "path": "lecs/Lec4-Module_4_Lists_Forms_APIs_WebView (2).pdf",
+      "pages": 53,
+      "sha256": "75cf6f0cc05110a4a5d62b92b403732c2619c5cac145918e4ba6b2d54fdae335",
+      "extraction": "sources/L4.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "CSE431 · MOBILE PROGRAMMING · FALL 2026 | Module 4 | Lists, Forms, APIs, the App Lifecycle &",
+          "characters": 267
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 4 · ROADMAP | What we will cover today | Seven parts, in the order you will need them when you build a real screen",
+          "characters": 1406
+        },
+        {
+          "pdf_page": 5,
+          "heading": "PART 1 | Local images & assets | Ship pictures inside the app: one folder, one entry in pubspec.yaml, one widget",
+          "characters": 199
+        },
+        {
+          "pdf_page": 6,
+          "heading": "ASSETS · 1 | Adding a local image: four steps | Create the folder, copy the file, declare it in pubspec.yaml, then restart the app",
+          "characters": 1720
+        },
+        {
+          "pdf_page": 7,
+          "heading": "ASSETS · 2 | pubspec.yaml rules that catch everyone | YAML is strict: most 'Unable to load asset' errors come from one of these four",
+          "characters": 1000
+        },
+        {
+          "pdf_page": 8,
+          "heading": "ASSETS · 3 | Showing the image: Image.asset | The path you pass must match pubspec.yaml exactly, starting from the project root",
+          "characters": 2215
+        },
+        {
+          "pdf_page": 9,
+          "heading": "PART 2 | Scrolling layouts | ListView instead of Column, the .builder and .separated constructors, GridView, and slivers",
+          "characters": 219
+        },
+        {
+          "pdf_page": 10,
+          "heading": "SCROLLING · 1 | Why ListView instead of Column + SingleChildScrollView? | All three put widgets in a vertical line. Only two of them scroll, and only one is built for lists",
+          "characters": 1669
+        },
+        {
+          "pdf_page": 11,
+          "heading": "SCROLLING · 2 | Choosing a scrolling widget | Keep this table: it answers most 'which widget?' questions in this part",
+          "characters": 1207
+        },
+        {
+          "pdf_page": 12,
+          "heading": "SCROLLING · 3 | ListView with children: one row is one ListTile | ListTile gives you a standard row: leading, title, subtitle, trailing",
+          "characters": 1766
+        },
+        {
+          "pdf_page": 13,
+          "heading": "SCROLLING · 4 | ListView.builder: build rows only when they are needed | You describe one row; Flutter calls your function for each row that is about to appear",
+          "characters": 1782
+        },
+        {
+          "pdf_page": 14,
+          "heading": "SCROLLING · 5 | ListView.separated: a lazy list with something between rows | Same as .builder, plus a separatorBuilder that draws what goes between two rows",
+          "characters": 1556
+        },
+        {
+          "pdf_page": 15,
+          "heading": "SCROLLING · 7 | GridView: a list with several items per row | Same idea as ListView, but the cross axis is split into columns",
+          "characters": 1227
+        },
+        {
+          "pdf_page": 16,
+          "heading": "SCROLLING · 8 | Three ways to build a grid | Fixed columns, a maximum tile width, or tiles built on demand",
+          "characters": 1543
+        },
+        {
+          "pdf_page": 17,
+          "heading": "SCROLLING · 9 | Which GridView constructor? | Pick by where the items come from and how the grid should adapt to screen size",
+          "characters": 1342
+        },
+        {
+          "pdf_page": 18,
+          "heading": "SCROLLING · 10 | Slivers: many sections, one scroll | A sliver is a slice of a scrollable area. CustomScrollView stacks slivers so they scroll as one page",
+          "characters": 1328
+        },
+        {
+          "pdf_page": 19,
+          "heading": "SCROLLING · 11 | Slivers in code: the coffee shop page | One CustomScrollView, four slivers, one smooth scroll",
+          "characters": 1753
+        },
+        {
+          "pdf_page": 20,
+          "heading": "SCROLLING · 12 | Lists, grids or slivers? | Match the requirement to the widget",
+          "characters": 799
+        },
+        {
+          "pdf_page": 21,
+          "heading": "PART 3 | Text input & forms | TextField vs TextFormField, controllers, Form, validators, and a login screen you can reuse",
+          "characters": 221
+        },
+        {
+          "pdf_page": 22,
+          "heading": "FORMS · 1 | TextField vs TextFormField: when to use which | TextFormField is a TextField that can join a Form, which adds validation and saving",
+          "characters": 1330
+        },
+        {
+          "pdf_page": 23,
+          "heading": "FORMS · 2 | The same field, both ways | Most properties are identical; the difference is how you react to the text",
+          "characters": 1757
+        },
+        {
+          "pdf_page": 24,
+          "heading": "FORMS · 3 | Building a form: six steps | Every form in this course follows the same order, and each step lives in a specific place in the State class",
+          "characters": 2030
+        },
+        {
+          "pdf_page": 25,
+          "heading": "FORMS · 4 · STEP 1 | Why a form needs three helper objects | Each one solves a problem the widgets cannot solve on their own",
+          "characters": 1656
+        },
+        {
+          "pdf_page": 26,
+          "heading": "FORMS · 4 | The building blocks of a form | Seven concepts, what each one is for, and where you will find it in the Student Form example",
+          "characters": 1701
+        },
+        {
+          "pdf_page": 27,
+          "heading": "FORMS · 5 | AutovalidateMode: when do error messages appear? | Set it on the Form (or on one field). The Student Form uses disabled: errors appear only after Submit",
+          "characters": 1846
+        },
+        {
+          "pdf_page": 28,
+          "heading": "FORMS · 5 · STEP 1 | TextEditingController: the field's text, in your code | The field and your code share one object, so you can read, change and clear what the user typed",
+          "characters": 399
+        },
+        {
+          "pdf_page": 29,
+          "heading": "FORMS · 6 · STEP 4 | FocusNode: moving from field to field | One FocusNode per field, a Next key on the keyboard, and requestFocus() to jump",
+          "characters": 1591
+        },
+        {
+          "pdf_page": 30,
+          "heading": "FORMS · 7 · STEPS 2 + 6 | Listeners: add in initState(), remove in dispose() | React while the user types or moves between fields, then undo it when the screen closes",
+          "characters": 2013
+        },
+        {
+          "pdf_page": 31,
+          "heading": "FORMS · 8 · STEPS 1, 2 + 6 | The whole State class, step by step | Declare the objects, add listeners, and clean everything up: the skeleton of every form screen",
+          "characters": 2473
+        },
+        {
+          "pdf_page": 32,
+          "heading": "FORMS · 9 · STEP 3 | Build: Form, GlobalKey and validators | A Form groups fields; each validator returns an error message, or null when the value is valid",
+          "characters": 2258
+        },
+        {
+          "pdf_page": 33,
+          "heading": "FORMS · 10 · STEP 5 | Submit: validate(), save(), reset() | Three methods on FormState, reached through the GlobalKey",
+          "characters": 1761
+        },
+        {
+          "pdf_page": 34,
+          "heading": "FORMS · 11 · STEPS 3–5 | A login screen you can reuse | Validation, a password toggle, a loading state and a safe async submit",
+          "characters": 2988
+        },
+        {
+          "pdf_page": 35,
+          "heading": "PART 4 | Working with APIs | Finding and reading APIs, building your own, consuming them with http and Dio, and showing the",
+          "characters": 252
+        },
+        {
+          "pdf_page": 36,
+          "heading": "APIS · 1 | What an API call is | Your app sends an HTTP request to a URL; the server answers with JSON",
+          "characters": 1202
+        },
+        {
+          "pdf_page": 37,
+          "heading": "APIS · 2 | Two free APIs to practise with | No sign-up and no key: open the URL in a browser before you write any Dart",
+          "characters": 1775
+        },
+        {
+          "pdf_page": 38,
+          "heading": "APIS · 3 | Reading API docs: Swagger UI | Swagger shows every endpoint of an OpenAPI description, and lets you try each one from the browser",
+          "characters": 1825
+        },
+        {
+          "pdf_page": 39,
+          "heading": "APIS · 4 | Build your own API in minutes: Retool API Generator | retool.com/api-generator: define columns, get a live REST endpoint with fake data",
+          "characters": 1866
+        },
+        {
+          "pdf_page": 40,
+          "heading": "APIS · 5 | Data modelling: from JSON to a Dart class | Every JSON key becomes a typed field; every JSON type maps to a Dart type",
+          "characters": 2118
+        },
+        {
+          "pdf_page": 41,
+          "heading": "APIS · 6 | The Coffee model, complete | A const constructor, a fromJson factory to read the server, and toJson to send data back",
+          "characters": 1980
+        },
+        {
+          "pdf_page": 42,
+          "heading": "APIS · 7 | Nested JSON: a model inside a model | A Product from the Fake Store API contains a Category object and a list of image URLs",
+          "characters": 2302
+        },
+        {
+          "pdf_page": 43,
+          "heading": "APIS · 8 | Let a tool write the first draft: JSON to Dart | javiercbk.github.io/json_to_dart turns a JSON sample into model classes",
+          "characters": 2781
+        },
+        {
+          "pdf_page": 44,
+          "heading": "APIS · 9 | Two HTTP clients: http and Dio | Both do the job. http is minimal; Dio adds configuration and tooling for bigger apps",
+          "characters": 2052
+        },
+        {
+          "pdf_page": 45,
+          "heading": "APIS · 13 | Organising the code: four layers | Screens never call http or Dio directly. Each layer has one job",
+          "characters": 2071
+        },
+        {
+          "pdf_page": 46,
+          "heading": "APIS · 16 | FutureBuilder: show a Future on screen | It rebuilds when the Future finishes, and the snapshot tells you which state you are in",
+          "characters": 1866
+        },
+        {
+          "pdf_page": 47,
+          "heading": "APIS · 17 | Putting it together: the coffee screen | Manager + FutureBuilder + ListView.separated + Image.network",
+          "characters": 2520
+        },
+        {
+          "pdf_page": 48,
+          "heading": "APIS · 18 | FutureBuilder in a Stateless vs a Stateful widget | The trap: creating the Future inside build() starts a new request on every rebuild",
+          "characters": 1270
+        },
+        {
+          "pdf_page": 49,
+          "heading": "APIS · 19 | The two correct patterns, side by side | Stateless works when the Future lives outside the widget; Stateful stores it in initState and can refresh with setState",
+          "characters": 2394
+        },
+        {
+          "pdf_page": 50,
+          "heading": "APIS · 20 | Stateless or Stateful? Quick answers | FutureBuilder does not require a StatefulWidget; it requires a Future that stays the same between builds",
+          "characters": 2015
+        },
+        {
+          "pdf_page": 51,
+          "heading": "PART 5 | WebView: the web inside your app | Showing a real web page as one widget in your Flutter screen, controlling it from Dart, and",
+          "characters": 262
+        },
+        {
+          "pdf_page": 52,
+          "heading": "WEBVIEW · 1 Official codelab — builds a complete example | https://codelabs.developers.google.com/codelabs/flutter- | What a WebView is webview#0",
+          "characters": 1797
+        },
+        {
+          "pdf_page": 53,
+          "heading": "WEBVIEW · 2 | A minimal WebView, step by step | Install the plugin, create a WebViewController once in initState(), show it with WebViewWidget",
+          "characters": 2168
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "path": "lecs/Lec5-Module_5_Data_Persistence_Design_Patterns (1).pdf",
+      "pages": 48,
+      "sha256": "9907c37650b0dab9722e1a715e62661f3651f45a1b25bde1b2090570d897359f",
+      "extraction": "sources/L5.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 5 · MOBILE PROGRAMMING | Data Persistence & | Design Patterns",
+          "characters": 500
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 5 | What we'll cover | Two halves: where your data lives, then how your code should be organized around it",
+          "characters": 1092
+        },
+        {
+          "pdf_page": 5,
+          "heading": "DATA PERSISTENCE · MOTIVATION | Everything from last week just... disappeared | Module 4's Dio example fetched real data — but closed the app, and it was gone",
+          "characters": 1454
+        },
+        {
+          "pdf_page": 6,
+          "heading": "DATA PERSISTENCE · THE BIG PICTURE | Where does data actually live? | RAM disappears with the process – everything persistent is a file inside your app’s private sandbox",
+          "characters": 375
+        },
+        {
+          "pdf_page": 7,
+          "heading": "SHAREDPREFERENCES · 1 | The simplest option: SharedPreferences | https://pub.dev/documentation/shared_preferences/latest/s",
+          "characters": 1669
+        },
+        {
+          "pdf_page": 8,
+          "heading": "SHAREDPREFERENCES · 2 | Three APIs, one package | https://docs.flutter.dev/cookbook/persistence/",
+          "characters": 1349
+        },
+        {
+          "pdf_page": 9,
+          "heading": "SHAREDPREFERENCES · UNDER THE HOOD | What “uses a cache” actually means | Same store on disk — the difference is whether each read goes through memory or to the platform",
+          "characters": 1780
+        },
+        {
+          "pdf_page": 10,
+          "heading": "SHAREDPREFERENCES · 3 | Save and load: the basic shape https://pub.dev/documentation/shared_preferences/latest/ | Every SharedPreferences call is async, and every value needs a null fallback when reading",
+          "characters": 927
+        },
+        {
+          "pdf_page": 11,
+          "heading": "FILES · 1 | https://docs.flutter.dev/cookbook/pe | Beyond key-value: reading & writing files rsistence/reading-writing-files",
+          "characters": 1613
+        },
+        {
+          "pdf_page": 12,
+          "heading": "FILES · 1B | From Dart objects to bytes on disk — and back | A file only stores text or bytes, so structured data is serialised to JSON on the way out",
+          "characters": 1674
+        },
+        {
+          "pdf_page": 13,
+          "heading": "FILES · 2 · THE COOKBOOK VERSION | The full read/write flow | Four small functions: find the path, reference the file, write, read",
+          "characters": 1248
+        },
+        {
+          "pdf_page": 14,
+          "heading": "F I L E S · 3 · I N T H E C O N TA C T S A P P | Exporting the contact list to a JSON file | data/export_service.dart — the four-step recipe, applied to real objects instead of a counter",
+          "characters": 2487
+        },
+        {
+          "pdf_page": 15,
+          "heading": "https://pub.dev/documentation/sqflite/latest/s | SQLITE · ROADMAP qflite/Database-class.html | The SQLite recipe at a glance https://docs.flutter.dev/cookbook/",
+          "characters": 3348
+        },
+        {
+          "pdf_page": 16,
+          "heading": "SQLITE · THE KEY IDEA | Every database call is a translation | sqflite never sees your Contact class — it only reads and writes Maps. You translate at the boundary.",
+          "characters": 2010
+        },
+        {
+          "pdf_page": 17,
+          "heading": "SQLITE · STEPS 1–2 | A real local database: SQLite via sqflite | When data needs structure and queries, not just a value or a blob",
+          "characters": 1565
+        },
+        {
+          "pdf_page": 18,
+          "heading": "SQLITE · STEP 2, COMPLETED | Step 2, finished: the model translates itself | domain/contact.dart — add the two conversion methods next to the fields, so they never drift apart",
+          "characters": 2409
+        },
+        {
+          "pdf_page": 19,
+          "heading": "SQLITE · STEPS 3–4 | Opening the database & creating the table WidgetsFlutterBinding.ensureInitialized() | doesn't return a success/failure result that you need to",
+          "characters": 1644
+        },
+        {
+          "pdf_page": 20,
+          "heading": "SQLITE · STEP 5 | Inserting a Contact — and handling duplicates | SQLite can enforce uniqueness — and gives you four ways to react to a conflict",
+          "characters": 1145
+        },
+        {
+          "pdf_page": 21,
+          "heading": "SQLITE · STEP 6 | Querying it back: the list of Contacts | A query returns raw Maps — converting them back into Contact objects is up to you",
+          "characters": 895
+        },
+        {
+          "pdf_page": 22,
+          "heading": "SQLITE · STEP 7 | Update and delete: always target rows with ? | Both take a where clause — the ? placeholders are filled safely from whereArgs",
+          "characters": 1679
+        },
+        {
+          "pdf_page": 23,
+          "heading": "DATA PERSISTENCE · SYNTHESIS | Choosing a persistence option | A quick decision guide — including where Firebase fits in",
+          "characters": 1152
+        },
+        {
+          "pdf_page": 24,
+          "heading": "D ATA P E R S I S T E N C E · D E C I S I O N G U I D E | Which storage? Ask four questions in order | Stop at the first “yes” — most real apps end up using two or three of these together",
+          "characters": 1673
+        },
+        {
+          "pdf_page": 25,
+          "heading": "D ATA P E R S I S T E N C E · B E Y O N D T H E F O U R | Two more tools — and where each one runs | Secrets need encryption, big SQL schemas need type safety, and not every package runs on every platform",
+          "characters": 2791
+        },
+        {
+          "pdf_page": 26,
+          "heading": "A FIRST LOOK | One more option: Firebase Realtime Database https://console.firebase.google.com/ | The same idea as SQLite — structured, queryable data — but living on a server, not the device",
+          "characters": 1261
+        },
+        {
+          "pdf_page": 27,
+          "heading": "A FIRST LOOK · 2 | There's a second Firebase database: Cloud Firestore | Newer, and increasingly the default recommendation for a new app — worth knowing it exists",
+          "characters": 1069
+        },
+        {
+          "pdf_page": 28,
+          "heading": "PART 2 | Design Patterns | Now that your app has UI, network calls, and three ways to store data — how do you keep the code sane?",
+          "characters": 256
+        },
+        {
+          "pdf_page": 29,
+          "heading": "D E S I G N PAT T E R N S · T H E P R O B L E M | The monolithic crisis: one State class does everything | The Contacts screen as most first versions look — colour each line by the job it is doing",
+          "characters": 3440
+        },
+        {
+          "pdf_page": 30,
+          "heading": "DESIGN PATTERNS · MOTIVATION | MVC? MVP? MVVM? Clean Architecture? MVI? | Every pattern below solves the exact same problem — separating what changes from what displays it",
+          "characters": 1249
+        },
+        {
+          "pdf_page": 31,
+          "heading": "D E S I G N PAT T E R N S · T H E S H A R E D I D E A | Separation of concerns: three jobs, three places | Every pattern today splits the monolith along the same lines — they only differ in how the pieces talk",
+          "characters": 2374
+        },
+        {
+          "pdf_page": 32,
+          "heading": "DESIGN PATTERNS · 1 | MVC: Model – View – Controller | One of the oldest, most well-known patterns in all of software engineering",
+          "characters": 943
+        },
+        {
+          "pdf_page": 33,
+          "heading": "D E S I G N PAT T E R N S · 1 B · M V C | One tap through MVC | Follow “add a contact” — and notice who has to tell the screen to redraw",
+          "characters": 2599
+        },
+        {
+          "pdf_page": 34,
+          "heading": "D E S I G N PAT T E R N S · 2 · M V C | MVC in the Contacts app: three classes | lib/patterns/mvc_mvp_examples.dart — same feature as the monolith, now with three clear jobs",
+          "characters": 3302
+        },
+        {
+          "pdf_page": 35,
+          "heading": "D E S I G N PAT T E R N S · 3 · M V P | MVP: the View becomes a passive interface | The Presenter makes every decision and explicitly tells the View what to show",
+          "characters": 2514
+        },
+        {
+          "pdf_page": 36,
+          "heading": "D E S I G N PAT T E R N S · 4 · M V P | MVP in the Contacts app: contract, Presenter, passive View | The Presenter holds the rules; the State only implements two “show” methods",
+          "characters": 3588
+        },
+        {
+          "pdf_page": 37,
+          "heading": "DESIGN PATTERNS · 5 · MVVM | MVVM: Model – View – ViewModel | Particularly well-suited to frameworks with rich data-binding — like Flutter",
+          "characters": 1120
+        },
+        {
+          "pdf_page": 38,
+          "heading": "D E S I G N PAT T E R N S · 5 B · M V V M | One tap through MVVM: nobody calls the View | The ViewModel changes its state and announces it — the View is already listening",
+          "characters": 1431
+        },
+        {
+          "pdf_page": 39,
+          "heading": "D E S I G N PAT T E R N S · 5 C · M V V M | The ViewModel: state in, commands out | ui/contacts_view_model.dart (sorting and delete omitted here) — a ChangeNotifier with no widgets and no SQL",
+          "characters": 2862
+        },
+        {
+          "pdf_page": 40,
+          "heading": "D E S I G N PAT T E R N S · 5 D · M V V M | The View: draw state, forward taps — nothing else | ui/contacts_screen.dart — no setState, no SQL, no validation anywhere in this file",
+          "characters": 4069
+        },
+        {
+          "pdf_page": 41,
+          "heading": "MVVM · ALTERNATIVE WITH STREAMS · 1 | MVVM in Flutter: a to-do list, Model & ViewModel | The ViewModel exposes a Stream — this is the reactive part",
+          "characters": 818
+        },
+        {
+          "pdf_page": 42,
+          "heading": "MVVM · ALTERNATIVE WITH STREAMS · 2 | MVVM in Flutter: the View | StreamBuilder rebuilds automatically, every time the ViewModel's stream emits",
+          "characters": 1075
+        },
+        {
+          "pdf_page": 43,
+          "heading": "D E S I G N PAT T E R N S · C O M PA R I S O N | Same tap, three patterns https://medium.com/@sparkleo/design-patterns-in- | flutter-implementing-mvc-mvp-and-mvvm-2b2ff24ec077",
+          "characters": 1953
+        },
+        {
+          "pdf_page": 44,
+          "heading": "DESIGN PATTERNS · 11A · CLEAN ARCHITECTURE | When one pattern isn't enough: Clean Architecture | A layered structure, with one strict rule: dependencies only point inward",
+          "characters": 1654
+        },
+        {
+          "pdf_page": 45,
+          "heading": "CLEAN ARCHITECTURE · 1 | Clean Architecture in one picture | Three folders, one rule. This is exactly the lib/ of the Part B demo",
+          "characters": 2185
+        },
+        {
+          "pdf_page": 46,
+          "heading": "D E S I G N PAT T E R N S · H O W - T O | Refactor a monolith into clean layers in 6 steps | The order matters: each step leaves the app running, so you can stop and test after any of them",
+          "characters": 2740
+        },
+        {
+          "pdf_page": 47,
+          "heading": "DESIGN PATTERNS · SYNTHESIS | https://docs.flutter.dev/app- | Choosing an architecture pattern architecture/guide",
+          "characters": 1623
+        },
+        {
+          "pdf_page": 48,
+          "heading": "S U M M A R Y · W H E N T O U S E W H AT | Cheat sheet: choosing a pattern | Start with the simplest row that fits — move down only when the app really needs it",
+          "characters": 1701
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "path": "lecs/Lec6-Module_6_Firebase.pdf",
+      "pages": 43,
+      "sha256": "b8a34c0d206047774a33b6a282c05b5bf69296c60eb03c1eed3424ec9098ff90",
+      "extraction": "sources/L6.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 58
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Fall 2026 | CSE431 · MOBILE PROGRAMMING · MODULE 6 | Cloud Services: Using Firebase in",
+          "characters": 349
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 6 | What we'll cover | From 'what is Firebase?' to a working app, in the order you would build it",
+          "characters": 1002
+        },
+        {
+          "pdf_page": 5,
+          "heading": "PART 0 | What is Firebase, and why? | What Firebase is, where it came from, how it differs from a traditional backend,",
+          "characters": 271
+        },
+        {
+          "pdf_page": 6,
+          "heading": "WHY FIREBASE · 1 | What is Firebase? https://firebase.google.com/ | Google's Backend-as-a-Service (BaaS): ready-made backend services you call from the app",
+          "characters": 1298
+        },
+        {
+          "pdf_page": 7,
+          "heading": "WHY FIREBASE · 2 EXPLAIN | A short history of Firebase | From a small chat startup to Google's platform for app backends",
+          "characters": 1288
+        },
+        {
+          "pdf_page": 8,
+          "heading": "WHY FIREBASE · 3 | From one phone to the cloud | Everything so far keeps data on one device. Firebase is the first tool that doesn't.",
+          "characters": 753
+        },
+        {
+          "pdf_page": 9,
+          "heading": "WHY FIREBASE · 4 | Why we need the cloud | Local storage keeps data on one phone; a backend shares it across users and devices",
+          "characters": 453
+        },
+        {
+          "pdf_page": 10,
+          "heading": "WHY FIREBASE · 5 | Traditional architecture: you build the backend | The app talks to YOUR server; you write, host, secure and scale every box on the right",
+          "characters": 1398
+        },
+        {
+          "pdf_page": 11,
+          "heading": "WHY FIREBASE · 6 | Firebase architecture: managed services | The app talks to Firebase directly; Security Rules replace most server checks",
+          "characters": 1627
+        },
+        {
+          "pdf_page": 12,
+          "heading": "WHY FIREBASE · 7 | Side by side: Traditional backend vs Firebase | Neither is 'better' — they move work and risk to different places",
+          "characters": 1451
+        },
+        {
+          "pdf_page": 13,
+          "heading": "WHY FIREBASE · 8 | What is free? Spark vs Blaze | This course uses only the free Spark plan — no credit card",
+          "characters": 1584
+        },
+        {
+          "pdf_page": 14,
+          "heading": "WHY FIREBASE · 9 | What our chat app uses from Firebase | Four services + Security Rules — all free on the Spark plan",
+          "characters": 2443
+        },
+        {
+          "pdf_page": 15,
+          "heading": "WHY FIREBASE · 10 | Three places to store data | Records you query · live values · files",
+          "characters": 1202
+        },
+        {
+          "pdf_page": 16,
+          "heading": "PART 1 | Setup | Firebase project, FlutterFire CLI, firebase_core, configuration files — and the",
+          "characters": 230
+        },
+        {
+          "pdf_page": 17,
+          "heading": "SETUP · 1 | The whole setup on one picture https://firebase.google.com/ | docs/flutter/setup",
+          "characters": 1016
+        },
+        {
+          "pdf_page": 18,
+          "heading": "SETUP · 2 | Adding Firebase to a Flutter app: four steps https://firebase.google.co | m/docs/flutter/setup",
+          "characters": 1662
+        },
+        {
+          "pdf_page": 19,
+          "heading": "SETUP · 3 | The best order: Firebase setup first, then code | Do the Console steps once, then build feature by feature https://firebase.google.com/codelabs/fi",
+          "characters": 1429
+        },
+        {
+          "pdf_page": 20,
+          "heading": "SETUP · 4 | Before you start: install the tools (once per computer) | Run these in a terminal",
+          "characters": 1155
+        },
+        {
+          "pdf_page": 21,
+          "heading": "SETUP · 5 CONSOLE LIVE DEMO | Create the Firebase project | console.firebase.google.com → Create a new Firebase project → name it",
+          "characters": 671
+        },
+        {
+          "pdf_page": 22,
+          "heading": "SETUP · 6 CODE LIVE DEMO | Run flutterfire configure | Terminal, inside the project folder: flutterfire configure --project=chat-proj-19dbd",
+          "characters": 571
+        },
+        {
+          "pdf_page": 23,
+          "heading": "SETUP · 7 | Initialize Firebase in main.dart | Three lines connect everything the CLI generated",
+          "characters": 779
+        },
+        {
+          "pdf_page": 24,
+          "heading": "PART 2 | Authentication | Knowing who is using your app — register, sign in, sign out, reset password, and",
+          "characters": 242
+        },
+        {
+          "pdf_page": 25,
+          "heading": "AUTHENTICATION · 1 | How Firebase Authentication works | https://firebase.google.com/docs/a",
+          "characters": 1395
+        },
+        {
+          "pdf_page": 26,
+          "heading": "AUTHENTICATION · 2 CONSOLE LIVE DEMO | Enable Email/Password: find the provider | Security → Authentication → Get started → Sign-in method",
+          "characters": 706
+        },
+        {
+          "pdf_page": 27,
+          "heading": "AUTHENTICATION · 3 | The four calls you need | All on FirebaseAuth.instance — each returns a Future",
+          "characters": 980
+        },
+        {
+          "pdf_page": 28,
+          "heading": "PART 3 | Cloud Firestore | Collections and documents, CRUD, queries and live streams — the main",
+          "characters": 233
+        },
+        {
+          "pdf_page": 29,
+          "heading": "FIRESTORE · 1 https://firebase.google.co | m/docs/firestore | What is Cloud Firestore? https://firebase.google.co",
+          "characters": 1382
+        },
+        {
+          "pdf_page": 30,
+          "heading": "FIRESTORE · 2 | The data model: collection → document → fields | Paths alternate collection / document — documents can hold sub-collections",
+          "characters": 1699
+        },
+        {
+          "pdf_page": 31,
+          "heading": "FIRESTORE · 3 | Write: add, set, merge, update, delete | Five calls cover almost every write",
+          "characters": 1462
+        },
+        {
+          "pdf_page": 32,
+          "heading": "FIRESTORE · 4 | Read once, or listen live | get() returns a Future · snapshots() returns a Stream",
+          "characters": 940
+        },
+        {
+          "pdf_page": 33,
+          "heading": "PART 4 | Realtime Database | A cloud-hosted JSON tree — live values and presence with onDisconnect()",
+          "characters": 199
+        },
+        {
+          "pdf_page": 34,
+          "heading": "REALTIME DATABASE · 1 | What is the Realtime Database? | All data is one JSON tree hosted in the cloud",
+          "characters": 1026
+        },
+        {
+          "pdf_page": 35,
+          "heading": "REALTIME DATABASE · 2 CODE LIVE DEMO | Presence with onDisconnect() | The SERVER runs an update when your phone disappears",
+          "characters": 1316
+        },
+        {
+          "pdf_page": 36,
+          "heading": "REALTIME DATABASE · 3 | Firestore or Realtime Database? | Most apps: Firestore for data, RTDB for presence-like features",
+          "characters": 1030
+        },
+        {
+          "pdf_page": 37,
+          "heading": "PART 5 | Push notifications (FCM) | Tokens, permission, three app states — sent for free from the Console and from",
+          "characters": 238
+        },
+        {
+          "pdf_page": 38,
+          "heading": "PUSH · 1 | FCM architecture | Senders → FCM backend → platform transport → device",
+          "characters": 1356
+        },
+        {
+          "pdf_page": 39,
+          "heading": "PUSH · 2 CODE | Permission and token | Ask · get the token · save it · keep it fresh",
+          "characters": 886
+        },
+        {
+          "pdf_page": 40,
+          "heading": "PART 6 | Security & Rules | https://firebase.google.com/docs/database/security",
+          "characters": 259
+        },
+        {
+          "pdf_page": 41,
+          "heading": "SECURITY · 1 | What are Firebase Security Rules? | They stand between your data and malicious users",
+          "characters": 908
+        },
+        {
+          "pdf_page": 42,
+          "heading": "SECURITY · 2 | Firestore rules: match and allow | From the chat demo's firestore.rules",
+          "characters": 1107
+        },
+        {
+          "pdf_page": 43,
+          "heading": "SYNTHESIS EXPLAIN | The connected ecosystem in action | Every service we met today, working together on one message",
+          "characters": 552
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "path": "lecs/Lec7-Module_7_Sensors_Location_GMaps.pdf",
+      "pages": 58,
+      "sha256": "5298c51001d7045062d8e0eca6d249c56c493d1c741786cbbf6244aebd99dfb9",
+      "extraction": "sources/L7.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 58
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 7 · MOBILE PROGRAMMING | Sensors, Location, | and Google Maps",
+          "characters": 472
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 7 | Three questions your phone can answer | Sense it, locate it, show it: three different jobs that real apps combine",
+          "characters": 1199
+        },
+        {
+          "pdf_page": 5,
+          "heading": "MODULE 7 | Today's roadmap: from hardware to the world | Why first, then three layers, each building on the one inside it",
+          "characters": 1440
+        },
+        {
+          "pdf_page": 6,
+          "heading": "MODULE 7 | Learning objectives | By the end of this lecture, you should be able to…",
+          "characters": 1063
+        },
+        {
+          "pdf_page": 7,
+          "heading": "PA R T 0 | Sensing the world: what & | why",
+          "characters": 245
+        },
+        {
+          "pdf_page": 8,
+          "heading": "WHAT & WHY · 1 | A day with your phone: guess the technology | Six moments from an ordinary day. For each one: sensor, location, map, or a mix?",
+          "characters": 1537
+        },
+        {
+          "pdf_page": 9,
+          "heading": "WHAT & WHY · 2 | Answers: most features combine two or more | Sensors say how the phone moves, location says where it is, the map shows it",
+          "characters": 1614
+        },
+        {
+          "pdf_page": 10,
+          "heading": "WHAT & WHY · 3 | The tunnel problem: why location is hard | You drive into a tunnel, GPS goes silent, and the car on the map still has to keep moving",
+          "characters": 1128
+        },
+        {
+          "pdf_page": 11,
+          "heading": "WHAT & WHY · 4 | What is a sensor? | A small piece of hardware that turns something physical into numbers your app can read",
+          "characters": 1178
+        },
+        {
+          "pdf_page": 12,
+          "heading": "WHAT & WHY · 5 | From a chip to your widget | Every reading travels the same road; each stop has one owner",
+          "characters": 1439
+        },
+        {
+          "pdf_page": 13,
+          "heading": "WHAT & WHY · 6 | How does a phone know where it is? | Three radio sources, mixed by a fused provider; each trades accuracy for battery",
+          "characters": 1550
+        },
+        {
+          "pdf_page": 14,
+          "heading": "WHAT & WHY · 7 | Sensor fusion: keeping the dot moving in a tunnel | When GNSS goes silent, motion sensors estimate the position until the signal returns",
+          "characters": 1431
+        },
+        {
+          "pdf_page": 15,
+          "heading": "WHAT & WHY · 8 | Today's demo app: Trip Companion | One small app, three tabs; each part of the lecture builds one tab",
+          "characters": 1177
+        },
+        {
+          "pdf_page": 16,
+          "heading": "PA R T 1 | Sensors | Reading motion, orientation and pressure straight from the device's own hardware",
+          "characters": 208
+        },
+        {
+          "pdf_page": 17,
+          "heading": "SENSORS · 1 | A smartphone is a box of sensors | Thirteen sensors wired to one device; the badge marks the four that sensors_plus reads",
+          "characters": 1900
+        },
+        {
+          "pdf_page": 18,
+          "heading": "SENSORS · 2 | Try it now: your phone is a sensor lab | Predict first, then do it. The free app phyphox shows the raw numbers live",
+          "characters": 1238
+        },
+        {
+          "pdf_page": 19,
+          "heading": "SENSORS · 3 | The four sensor events at a glance | Every event carries readings on the device's x, y and z axes (the barometer gives one pressure value)",
+          "characters": 1169
+        },
+        {
+          "pdf_page": 20,
+          "heading": "SENSORS · 4 | Two accelerometer readings, one key difference | Whether gravity is included in the numbers you get back",
+          "characters": 946
+        },
+        {
+          "pdf_page": 21,
+          "heading": "SENSORS · 5 | GyroscopeEvent: how the device rotates | Rotation rate around each axis, in rad/s: the roll / pitch / yaw model",
+          "characters": 1155
+        },
+        {
+          "pdf_page": 22,
+          "heading": "SENSORS · 6 | Magnetometer and barometer | The magnetic field around the device, and the air pressure it sits in",
+          "characters": 1167
+        },
+        {
+          "pdf_page": 23,
+          "heading": "SENSORS · 7 | Before the code: how your app listens to a sensor | Five steps, the same for every sensor. Think of subscribing to a YouTube channel",
+          "characters": 1540
+        },
+        {
+          "pdf_page": 24,
+          "heading": "SENSORS · 8 | Future vs Stream: one delivery vs a live feed | You already know Future and FutureBuilder; a Stream is the same idea, many times",
+          "characters": 970
+        },
+        {
+          "pdf_page": 25,
+          "heading": "SENSORS · 9 | sensors_plus: one plugin, four sensors | A Flutter plugin for the accelerometer, gyroscope, magnetometer and barometer",
+          "characters": 1683
+        },
+        {
+          "pdf_page": 26,
+          "heading": "SENSORS · 11 | Every sensor is a broadcast Stream | Five stream functions, one shape, and a samplingPeriod you choose",
+          "characters": 1829
+        },
+        {
+          "pdf_page": 27,
+          "heading": "SENSORS · 12 | A live accelerometer reading, on screen | Subscribe in initState(), update the UI with setState()",
+          "characters": 2996
+        },
+        {
+          "pdf_page": 28,
+          "heading": "SENSORS · 13 | Discussion: think before you scroll | 1 Does calling accelerometerEventStream().listen() in initState() mean the app reads the sensor only once?",
+          "characters": 635
+        },
+        {
+          "pdf_page": 29,
+          "heading": "SENSORS · 14 | Answers: managing the subscription | What the discussion questions are really about",
+          "characters": 2030
+        },
+        {
+          "pdf_page": 30,
+          "heading": "SENSORS · 15 | The cleaner way: StreamBuilder | No subscription to store, no dispose() to forget",
+          "characters": 1725
+        },
+        {
+          "pdf_page": 31,
+          "heading": "SENSORS · 16 | Testing without a phone: virtual sensors | Android Emulator › Extended Controls › Virtual sensors drives the same streams",
+          "characters": 1461
+        },
+        {
+          "pdf_page": 32,
+          "heading": "SENSORS · 17 | Mini challenge: a shake detector | Like 'shake to report a problem' in many apps: the workflow first, then the code",
+          "characters": 2165
+        },
+        {
+          "pdf_page": 33,
+          "heading": "PA R T 2 | Location | One of the truly unique capabilities of a mobile device: knowing where it is",
+          "characters": 201
+        },
+        {
+          "pdf_page": 34,
+          "heading": "LOCATION · 1 | Build location-aware apps | Users carry their phones everywhere; location makes the experience contextual",
+          "characters": 928
+        },
+        {
+          "pdf_page": 35,
+          "heading": "LOCATION · 2 | Latitude and longitude: an address for every point on Earth | Your position is just two numbers, plus how sure the phone is about them",
+          "characters": 1104
+        },
+        {
+          "pdf_page": 36,
+          "heading": "LOCATION · 3 | What is a permission, and who shows the popup? | A permission is the user's consent, enforced by the operating system, to use protected data or hardware",
+          "characters": 1564
+        },
+        {
+          "pdf_page": 37,
+          "heading": "LOCATION · 5 | Location permission has two independent dimensions | Every permission is a combination of a category and an accuracy level",
+          "characters": 1154
+        },
+        {
+          "pdf_page": 38,
+          "heading": "LOCATION · 4 | Which permission would you grant? | Vote for each app: none, approximate, precise, and is background really needed?",
+          "characters": 1072
+        },
+        {
+          "pdf_page": 39,
+          "heading": "LOCATION · 6 | Foreground or background? Default to foreground | Background location is the exception, and both platforms make it visible to the user",
+          "characters": 1552
+        },
+        {
+          "pdf_page": 40,
+          "heading": "LOCATION · 7 | Location accuracy is a direct battery (power) trade-off | Four Android priority levels, from zero extra power to maximum precision",
+          "characters": 1262
+        },
+        {
+          "pdf_page": 41,
+          "heading": "LOCATION · 8 | The geolocator plugin: what you get | Access to the platform's best location provider, plus real utility functions",
+          "characters": 1457
+        },
+        {
+          "pdf_page": 42,
+          "heading": "LOCATION · 9 | Getting the current location: the workflow first | Five steps in a fixed order. Like borrowing a book from the library",
+          "characters": 1824
+        },
+        {
+          "pdf_page": 43,
+          "heading": "LOCATION · 10 | When the answer is 'no': three cases, three messages | Each failure needs a different, friendly response, never a crash",
+          "characters": 1299
+        },
+        {
+          "pdf_page": 44,
+          "heading": "LOCATION · 11 | What the user actually sees | The same three cases on screen: a clear sentence and one button that fixes it",
+          "characters": 1103
+        },
+        {
+          "pdf_page": 45,
+          "heading": "LOCATION · 12 | Implementing location with geolocator: 8 steps | From an empty project to live position updates",
+          "characters": 1648
+        },
+        {
+          "pdf_page": 46,
+          "heading": "LOCATION · 12 | The canonical pattern: _determinePosition() | Four gates, in order, before a position is ever returned",
+          "characters": 1904
+        },
+        {
+          "pdf_page": 47,
+          "heading": "LOCATION · 13 | Steps 2 and 3: declare the permission | Without these lines the OS never shows the popup, whatever your Dart code does",
+          "characters": 1624
+        },
+        {
+          "pdf_page": 48,
+          "heading": "LOCATION · 14 | One-time or continuous? Pickup pin vs following the rider | Same plugin, two shapes: a Future for one answer, a Stream for a live feed",
+          "characters": 1218
+        },
+        {
+          "pdf_page": 49,
+          "heading": "LOCATION · 15 | Steps 6 to 8: settings fallback and live updates | Build on _determinePosition() (steps 4 and 5), then stream positions and clean up",
+          "characters": 2005
+        },
+        {
+          "pdf_page": 50,
+          "heading": "LOCATION · 16 | Test location without leaving the room | The emulator can pretend to be anywhere, or walk a whole route for you",
+          "characters": 1623
+        },
+        {
+          "pdf_page": 51,
+          "heading": "PA R T 3 | Google Maps | Putting a real, interactive map, and the location data from this lecture, on screen",
+          "characters": 218
+        },
+        {
+          "pdf_page": 52,
+          "heading": "GOOGLE MAPS · 1 | Geolocator finds it, Google Maps shows it | The complete process behind a \"Find my location\" button",
+          "characters": 1271
+        },
+        {
+          "pdf_page": 53,
+          "heading": "GOOGLE MAPS · 2 | Map vocabulary in everyday words | Six names you will see in every Google Maps code sample",
+          "characters": 1086
+        },
+        {
+          "pdf_page": 54,
+          "heading": "GOOGLE MAPS · 3 | What is free, and what costs? | Sensors and location cost battery, not money; only the map needs a billing account",
+          "characters": 1576
+        },
+        {
+          "pdf_page": 55,
+          "heading": "GOOGLE MAPS · 4 | API key vs location permission: two different locks | Students mix these up more than anything else in this part",
+          "characters": 1344
+        },
+        {
+          "pdf_page": 56,
+          "heading": "GOOGLE MAPS · 5 | Getting set up: API key and enabled SDKs | A one-time console setup, then the map behaves like any other widget",
+          "characters": 1583
+        },
+        {
+          "pdf_page": 57,
+          "heading": "GOOGLE MAPS · 7 | The GoogleMap widget | One widget for the base map, overlays, camera and user interaction",
+          "characters": 1228
+        },
+        {
+          "pdf_page": 58,
+          "heading": "GOOGLE MAPS · 8 | Drawing on the map | Markers, polylines, polygons and circles are just Sets you pass to the GoogleMap widget",
+          "characters": 1882
+        }
+      ]
+    },
+    {
+      "id": "L8",
+      "path": "lecs/Lec8-Animation_TTS_STT.pdf",
+      "pages": 40,
+      "sha256": "10271837b21ce52f5652de6108019dd1aa93ff3ac933ee16dfb1e183a45e8e1e",
+      "extraction": "sources/L8.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 8 · MOBILE PROGRAMMING | Animation, Motion Widgets | & Giving Your App a Voice",
+          "characters": 550
+        },
+        {
+          "pdf_page": 4,
+          "heading": "MODULE 8 | What we'll cover | From the simplest animation in Flutter to full manual control, then giving the app a voice",
+          "characters": 1281
+        },
+        {
+          "pdf_page": 5,
+          "heading": "A N I M AT I O N · D E F I N I T I O N | What is an animation? | Rapidly showing a sequence of still frames that differ only slightly, so the eye sees motion",
+          "characters": 1115
+        },
+        {
+          "pdf_page": 6,
+          "heading": "A N I M AT I O N · T Y P E S | Two families of animation | Drawing-based animations are made by a designer. Code-based animations are written in Dart",
+          "characters": 1892
+        },
+        {
+          "pdf_page": 7,
+          "heading": "A N I M AT I O N · T H E B I G I D E A | Why animate, and the two ways to do it | Without animation a change jumps. With animation, Flutter fills in the frames between the old value and the new one",
+          "characters": 1546
+        },
+        {
+          "pdf_page": 8,
+          "heading": "STUDY SHEET | Animation vocabulary in plain words | Every term from today, what it means, and its closest CSS equivalent",
+          "characters": 2267
+        },
+        {
+          "pdf_page": 9,
+          "heading": "STUDY SHEET | If you know CSS animation, you already know this | Same three ideas, different syntax. Watch out: Flutter's 'Transition' widgets are NOT CSS 'transition'",
+          "characters": 2274
+        },
+        {
+          "pdf_page": 10,
+          "heading": "IMPLICIT ANIMATION · 1 https://docs.flutter.dev/ui/ | widgets/animation | The AnimatedX widget family",
+          "characters": 1504
+        },
+        {
+          "pdf_page": 11,
+          "heading": "IMPLICIT ANIMATION · 2 | One pattern, twenty widgets | Change a property. Give it a duration. Flutter animates the difference — you never touch a single frame.",
+          "characters": 1303
+        },
+        {
+          "pdf_page": 12,
+          "heading": "IMPLICIT ANIMATION · 3 ► DEMO · A1 | AnimatedContainer: the one you'll use constantly | Every property Container has — size, color, padding, alignment — all animated together, for free",
+          "characters": 1259
+        },
+        {
+          "pdf_page": 13,
+          "heading": "I M P L I C I T A N I M AT I O N · 4 ► DEMO · A1 | What actually happens when you tap | setState() never animates anything. It changes a value and asks for a rebuild. The widget does the animating",
+          "characters": 1012
+        },
+        {
+          "pdf_page": 14,
+          "heading": "I M P L I C I T A N I M AT I O N · 5 ► DEMO · A6 | Curves: same duration, different feel | A curve maps time (0→1) to progress (0→1). It changes the pace of an animation, never its length",
+          "characters": 1701
+        },
+        {
+          "pdf_page": 15,
+          "heading": "I M P L I C I T A N I M AT I O N · 6 ► DEMO · A7 | More one-liners, and TweenAnimationBuilder | The official catalogue has more AnimatedX widgets. Same pattern every time: value + duration (+ curve)",
+          "characters": 1660
+        },
+        {
+          "pdf_page": 16,
+          "heading": "IMPLICIT ANIMATION · 7 ► DEMO · A2 | Fading: AnimatedOpacity & AnimatedCrossFade | One fades a single widget; the other cross-fades between two entirely different ones",
+          "characters": 2150
+        },
+        {
+          "pdf_page": 17,
+          "heading": "I M P L I C I T A N I M AT I O N · 9 ► DEMO · A4 | AnimatedList: really inserting and removing | Change your data AND tell the list, through its State, with the same index, every time",
+          "characters": 2520
+        },
+        {
+          "pdf_page": 18,
+          "heading": "CHECKPOINT | Which widget would you use? | Ask the class before revealing the right-hand column. Recognising the situation matters more than memorising names",
+          "characters": 1404
+        },
+        {
+          "pdf_page": 19,
+          "heading": "EXPLICIT ANIMATION · 1 | Beyond implicit: AnimationController | Every AnimatedX widget you just saw is quietly built on top of this exact mechanism",
+          "characters": 1742
+        },
+        {
+          "pdf_page": 20,
+          "heading": "E X P L I C I T A N I M AT I O N · 2 ► DEMO · B2 | The controller is a clock: value over time | Same controller, three playback calls, three very different graphs. Tweens then map 0→1 onto real values",
+          "characters": 2298
+        },
+        {
+          "pdf_page": 21,
+          "heading": "EXPLICIT ANIMATION · 3 ► DEMO · B1 | A full, real explicit animation | A continuously rotating widget, something no AnimatedX widget can do. Note: import 'dart:math' as math",
+          "characters": 1643
+        },
+        {
+          "pdf_page": 22,
+          "heading": "E X P L I C I T A N I M AT I O N · 4 ► DEMO · B1 · B2 | Same idea with a Tween, plus full playback control | Tweens map 0→1 onto real values. The controller is your remote control",
+          "characters": 2104
+        },
+        {
+          "pdf_page": 23,
+          "heading": "EXPLICIT ANIMATION · 5 ► DEMO · B3 | The XTransition widget family | Ready-made widgets that take an Animation from your controller, instead of a plain value",
+          "characters": 1205
+        },
+        {
+          "pdf_page": 24,
+          "heading": "E X P L I C I T A N I M AT I O N · 6 ► DEMO · B4 | Choreography: one controller, staggered with Interval | Each element listens to its own slice of a single 0→1 timeline. Overlapping slices make the motion feel fluid",
+          "characters": 1637
+        },
+        {
+          "pdf_page": 25,
+          "heading": "E X P L I C I T A N I M AT I O N · 7 ► DEMO · B5 | Hero, visually: one widget, two screens | Two Hero widgets with the same tag. During Navigator.push, Flutter flies the child from one position and size to the other",
+          "characters": 3084
+        },
+        {
+          "pdf_page": 26,
+          "heading": "EXPLICIT ANIMATION · 8 ► DEMO · B5 | Hero: a shared element that flies between screens | Named in Flutter's own widget list, but never shown as code — an explicit animation Flutter already built for you",
+          "characters": 1322
+        },
+        {
+          "pdf_page": 27,
+          "heading": "E X P L I C I T A N I M AT I O N · 9 ► DEMO · B6 | Sprite animation: a controller picks the frame | Flutter has no sprite widget. A flip-book is just an IntTween driving an index into a list of frames",
+          "characters": 2046
+        },
+        {
+          "pdf_page": 28,
+          "heading": "BEYOND FLUTTER'S BUILT-INS ► DEMO · B7 | When code alone isn't the right tool: Rive & Lottie | The professional standard for anything more elaborate than a transition — authored visually, played back in Flutter",
+          "characters": 2005
+        },
+        {
+          "pdf_page": 29,
+          "heading": "PART 2 | Giving Your App a Voice | Text-to-Speech output, and Speech-to-Text input — both directions, both real code",
+          "characters": 222
+        },
+        {
+          "pdf_page": 30,
+          "heading": "VOICE · THE BIG IDEA | Two directions of voice | Text-to-Speech: the app talks to the user. Speech-to-Text: the user talks to the app",
+          "characters": 1221
+        },
+        {
+          "pdf_page": 31,
+          "heading": "TEXT-TO-SPEECH · 1 | flutter_tts: setup and instantiation | One package, cross-platform — the OS's own text-to-speech engine, from Dart",
+          "characters": 693
+        },
+        {
+          "pdf_page": 32,
+          "heading": "TEXT-TO-SPEECH · 2 ► DEMO · C1 | A configured, working voice | The full official method list, put to use in one real function",
+          "characters": 1076
+        },
+        {
+          "pdf_page": 33,
+          "heading": "TEX T -TO-SPEECH · 3 ► DEMO · C1 | Knowing what the voice is doing: handlers | Callbacks for start, each word, completion, cancel and errors are the basis of any speaking UI",
+          "characters": 1406
+        },
+        {
+          "pdf_page": 34,
+          "heading": "SPEECH-TO-TEXT · 1 | speech_to_text: the code the official material never showed | The official material describes this package in three bullet points and stops there — here's the real implementation",
+          "characters": 886
+        },
+        {
+          "pdf_page": 35,
+          "heading": "SPEECH-TO-TEXT · 3 ► DEMO · C2 | Listening, and reacting to what's heard | A callback fires with partial AND final results, live, as the user speaks",
+          "characters": 1493
+        },
+        {
+          "pdf_page": 36,
+          "heading": "PUTTING IT TOGETHER · 1 | A voice assistant is just... both, taking turns | Speak a prompt, wait for it to finish, then listen — the exact pattern awaitSpeakCompletion was built for",
+          "characters": 916
+        },
+        {
+          "pdf_page": 37,
+          "heading": "PUTTING IT TOGETHER · 2 ► DEMO · C3 | Taking turns, on a timeline | Who is doing what during one conversation turn of the voice assistant (Demo C3)",
+          "characters": 1534
+        },
+        {
+          "pdf_page": 38,
+          "heading": "PUTTING IT TOGETHER · 3 ► DEMO · C3 | The complete loop, with the guards | What the short version leaves out: init checks, one turn at a time, final result only, and time-outs",
+          "characters": 1479
+        },
+        {
+          "pdf_page": 39,
+          "heading": "SYNTHESIS | Choosing your animation approach | Four options, roughly ordered by how much control — and effort — they trade for simplicity",
+          "characters": 1514
+        },
+        {
+          "pdf_page": 40,
+          "heading": "REFERENCES | Read more: official docs and packages | Every link is clickable in slideshow mode. The speaker notes of each slide list the links for that topic",
+          "characters": 1875
+        }
+      ]
+    },
+    {
+      "id": "L9",
+      "path": "lecs/Lec9-State_Management.pdf",
+      "pages": 63,
+      "sha256": "e831c464cc006f5da67edda62e8956ca8b56b75d61802ac826950d2a2247f81c",
+      "extraction": "sources/L9.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 48
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "MODULE 8 · MOBILE PROGRAMMING | State Management & | Mobile App Testing",
+          "characters": 370
+        },
+        {
+          "pdf_page": 4,
+          "heading": "LEC 8 · THE STORY | One app, three questions | Everything today answers one of these questions about the same app.",
+          "characters": 873
+        },
+        {
+          "pdf_page": 5,
+          "heading": "OUR RUNNING EXAMPLE | Ordering Coffee App: three places show the SAME data | Add a coffee → the badge, the tile and the cart screen must all change together.",
+          "characters": 703
+        },
+        {
+          "pdf_page": 6,
+          "heading": "PART 1 · ORGANIZE | State Management | Where does the data live, and how does every screen find out",
+          "characters": 203
+        },
+        {
+          "pdf_page": 7,
+          "heading": "STATE · 1 | What is state? | State is any data that can change while the app runs and that affects what the user sees.",
+          "characters": 664
+        },
+        {
+          "pdf_page": 8,
+          "heading": "STATE · 2 | What is state management? | State management is how the app stores, updates and shares its state, so the screen always shows the",
+          "characters": 782
+        },
+        {
+          "pdf_page": 9,
+          "heading": "STATE · 3 | Why is state management important? | Avoid unnecessary Keep the app fast and",
+          "characters": 980
+        },
+        {
+          "pdf_page": 10,
+          "heading": "STATE · 4 | UI = f(state): Flutter draws the screen from data | https://docs.flutter.dev/data-and-",
+          "characters": 1195
+        },
+        {
+          "pdf_page": 11,
+          "heading": "STATE · 5 · SETSTATE | setState(): the steps of one tap | setState() is already state management, for ONE widget.",
+          "characters": 1479
+        },
+        {
+          "pdf_page": 12,
+          "heading": "YOUR TURN · PREDICT YOUR TURN | What does the screen show after 3 taps? | From last year's pop quiz. Vote: A, B or C.",
+          "characters": 1125
+        },
+        {
+          "pdf_page": 13,
+          "heading": "ANSWER · B | The data changed. Nobody told Flutter. | count is 3 in memory, but build() never ran again → the screen still shows 0.",
+          "characters": 744
+        },
+        {
+          "pdf_page": 14,
+          "heading": "STATE · 6 | Ephemeral (local) state vs. app (shared) state https://docs.flutter.dev/data-and- | First question for any piece of data: WHO needs it? backend/state-mgmt/ephemeral-vs-app",
+          "characters": 837
+        },
+        {
+          "pdf_page": 15,
+          "heading": "YOUR TURN · SORT IT YOUR TURN | Local or shared? Sort Ordering App's data | One minute with your neighbour, then we vote.",
+          "characters": 837
+        },
+        {
+          "pdf_page": 16,
+          "heading": "ANSWER · SORT IT | Who needs it decides where it lives | LOCAL SHARED/GLOBAL",
+          "characters": 1027
+        },
+        {
+          "pdf_page": 17,
+          "heading": "BUILT-IN TOOL 1 | setState(): Flutter's built-in state management | What it is: a method that updates the state of a StatefulWidget and rebuilds it.",
+          "characters": 1153
+        },
+        {
+          "pdf_page": 18,
+          "heading": "BUILT-IN TOOL 2 | InheritedWidget: pass data DOWN the tree | The low-level mechanism. Provider is built on top of it.",
+          "characters": 1722
+        },
+        {
+          "pdf_page": 19,
+          "heading": "STATE · 7 | The problem: prop drilling | Keep the cart in one screen's setState, and you must pass it by hand to every widget that needs it.",
+          "characters": 815
+        },
+        {
+          "pdf_page": 20,
+          "heading": "STATE · 8 | The fix every package uses: lift the state out | Put the cart in ONE object above the screens. Widgets listen to it; a change notifies only the listeners.",
+          "characters": 1187
+        },
+        {
+          "pdf_page": 21,
+          "heading": "STATE · 9 · DECISION | When do you need a state-management package? | Ask these questions about each piece of data, in order.",
+          "characters": 919
+        },
+        {
+          "pdf_page": 22,
+          "heading": "STATE · 10 | Real state has three faces: loading, error, data | Data from a server can be waiting, can fail, or can arrive. The screen must show all three.",
+          "characters": 1425
+        },
+        {
+          "pdf_page": 23,
+          "heading": "THE OPTIONS | Popular state-management approaches | From the official list: docs.flutter.dev/data-and-backend/state-mgmt/options",
+          "characters": 1512
+        },
+        {
+          "pdf_page": 24,
+          "heading": "THE OPTIONS | Solutions ordered by complexity | Solution Complexity Best for Pros Cons",
+          "characters": 1084
+        },
+        {
+          "pdf_page": 25,
+          "heading": "THE OPTIONS | Are these packages doing the same thing? | YES, the same job. They differ in HOW they answer three questions.",
+          "characters": 1102
+        },
+        {
+          "pdf_page": 26,
+          "heading": "THE OPTIONS · KEY IDEA | Every package gives you the same 5 tools | Only the NAMES change. Learn the 5 roles once; the full name table is at the end of Part 1.",
+          "characters": 930
+        },
+        {
+          "pdf_page": 27,
+          "heading": "PROVIDER · 1 | Key aspects of Provider https://pub.dev/packages/provider | Aspect What it means",
+          "characters": 1153
+        },
+        {
+          "pdf_page": 28,
+          "heading": "PROVIDER · 2 · HOW IT WORKS | Provider: widgets listen to a notifier | Tap \"Add\" read().add(c) notifyListeners() Listeners rebuild Badge shows 1",
+          "characters": 1070
+        },
+        {
+          "pdf_page": 29,
+          "heading": "PROVIDER · 3 · THE STEPS | Provider in 6 steps | Install the package",
+          "characters": 910
+        },
+        {
+          "pdf_page": 30,
+          "heading": "PROVIDER · STEPS 1–2 | Create the state class | lib/demo2_provider/cart_model.dart",
+          "characters": 1496
+        },
+        {
+          "pdf_page": 31,
+          "heading": "PROVIDER · STEP 3 | Provide it ABOVE the app | lib/main.dart: then every screen, and every route you push, can find it.",
+          "characters": 1714
+        },
+        {
+          "pdf_page": 32,
+          "heading": "PROVIDER · STEP 4A · BUILD | Consumer<T>: rebuild only the builder | lib/demo2_provider/provider_demo.dart [B]: the menu body",
+          "characters": 1990
+        },
+        {
+          "pdf_page": 33,
+          "heading": "PROVIDER · STEP 4B · BUILD | context.watch<T>(): the same, inside build() | lib/demo2_provider/provider_demo.dart [E]: the cart screen",
+          "characters": 1915
+        },
+        {
+          "pdf_page": 34,
+          "heading": "PROVIDER · STEP 5 · SELECT | Selector & context.select: rebuild for ONE value | The badge only cares about the count, so it should not rebuild for anything else.",
+          "characters": 1727
+        },
+        {
+          "pdf_page": 35,
+          "heading": "PROVIDER · STEP 6 · READ | context.read<T>(): change data, no rebuild | lib/demo2_provider/provider_demo.dart [D]: the Add button",
+          "characters": 1988
+        },
+        {
+          "pdf_page": 36,
+          "heading": "PROVIDER · TOOLBOX 1 · PROVIDE | Provider types: one for each kind of value | Provider type Gives the widgets… App example",
+          "characters": 1280
+        },
+        {
+          "pdf_page": 37,
+          "heading": "PROVIDER · TOOLBOX 2 · USE | Consumer, Selector, watch, read, select: which one? | Tool Role Rebuilds? Use it for",
+          "characters": 1218
+        },
+        {
+          "pdf_page": 38,
+          "heading": "PROVIDER · ASYNC STATE | Loading, error and data with Provider | lib/demo2_provider/cart_model.dart (simplified). The Consumer on the Step 4a slide shows the three faces.",
+          "characters": 1034
+        },
+        {
+          "pdf_page": 39,
+          "heading": "PROVIDER · PROS & CONS | Provider: strengths and limits | Pros Cons",
+          "characters": 820
+        },
+        {
+          "pdf_page": 40,
+          "heading": "BLOC & CUBIT · 1 | The Bloc family: Cubit and Bloc | One package (flutter_bloc), two styles. Both produce STATES; they differ in what goes IN.",
+          "characters": 972
+        },
+        {
+          "pdf_page": 41,
+          "heading": "BLOC & CUBIT · 1 | The Bloc family: Cubit and Bloc | https://pub.dev/packages/bloc",
+          "characters": 118
+        },
+        {
+          "pdf_page": 42,
+          "heading": "BLOC & CUBIT · 2 | Cubit or Bloc? How to choose | Cubit Bloc",
+          "characters": 1145
+        },
+        {
+          "pdf_page": 43,
+          "heading": "CUBIT · THE STEPS | Cubit in 5 steps | Install the package",
+          "characters": 658
+        },
+        {
+          "pdf_page": 44,
+          "heading": "CUBIT · STEPS 1–2 | Create the Cubit | lib/demo5_cubit/cart_cubit.dart",
+          "characters": 1318
+        },
+        {
+          "pdf_page": 45,
+          "heading": "CUBIT & BLOC · STEP 3 · PROVIDE | BlocProvider: provide it above the app | lib/main.dart: the same widget for Cubits and Blocs.",
+          "characters": 1661
+        },
+        {
+          "pdf_page": 46,
+          "heading": "CUBIT · STEPS 4–5 | Show the state, change the state | lib/demo5_cubit/cubit_demo.dart",
+          "characters": 1522
+        },
+        {
+          "pdf_page": 47,
+          "heading": "BLOC · THE STEPS | Bloc in 5 steps | List the events",
+          "characters": 676
+        },
+        {
+          "pdf_page": 48,
+          "heading": "BLOC · STEPS 1–3 | Events in, states out | lib/demo6_bloc/cart_bloc.dart",
+          "characters": 1931
+        },
+        {
+          "pdf_page": 49,
+          "heading": "BLOC · STEPS 4–5 | Send events from the UI | lib/demo6_bloc/bloc_demo.dart [D]: the UI never changes the cart itself.",
+          "characters": 1763
+        },
+        {
+          "pdf_page": 50,
+          "heading": "FLUTTER_BLOC WIDGETS | The flutter_bloc widgets: which one, when? | They work the same for Cubit and Bloc.",
+          "characters": 1918
+        },
+        {
+          "pdf_page": 51,
+          "heading": "FLUTTER_BLOC WIDGETS | Builder vs. Listener vs. Consumer | The key question: should the state REDRAW something, or DO something once?",
+          "characters": 1019
+        },
+        {
+          "pdf_page": 52,
+          "heading": "FLUTTER_BLOC WIDGETS · CHOOSE | Which Bloc widget? Ask two questions | Start at the top. Every answer ends at exactly one widget.",
+          "characters": 1110
+        },
+        {
+          "pdf_page": 53,
+          "heading": "FLUTTER_BLOC · BUILD | BlocBuilder (+ buildWhen) | bloc_demo.dart [B]: the badge rebuilds only when the count changed.",
+          "characters": 1565
+        },
+        {
+          "pdf_page": 54,
+          "heading": "FLUTTER_BLOC · SELECT | BlocSelector: rebuild for ONE value | cubit_demo.dart [A]: shorter than buildWhen when you need one value.",
+          "characters": 1770
+        },
+        {
+          "pdf_page": 55,
+          "heading": "FLUTTER_BLOC · LISTEN | BlocListener: do something once | bloc_demo.dart [A]: a snackbar every time the count goes UP.",
+          "characters": 1833
+        },
+        {
+          "pdf_page": 56,
+          "heading": "FLUTTER_BLOC · BUILD + LISTEN | BlocConsumer: builder and listener together | cubit_demo.dart [D]: show the cart AND warn when it becomes empty.",
+          "characters": 1902
+        },
+        {
+          "pdf_page": 57,
+          "heading": "FLUTTER_BLOC WIDGETS · COMPARE | The four widgets side by side | Same inputs (a bloc and its state), different jobs.",
+          "characters": 1909
+        },
+        {
+          "pdf_page": 58,
+          "heading": "FLUTTER_BLOC WIDGETS · CUBIT & BLOC | One set of widgets for Cubit AND Bloc | The widgets only see the STATE that comes out. Only the way you CHANGE the state differs.",
+          "characters": 1602
+        },
+        {
+          "pdf_page": 59,
+          "heading": "FLUTTER_BLOC WIDGETS · PITFALLS | 4 common mistakes, and the fix | Most Bloc bugs in student projects are one of these.",
+          "characters": 1159
+        },
+        {
+          "pdf_page": 60,
+          "heading": "CUBIT & BLOC · ASYNC STATE | Loading, error, data: one class per state | lib/demo5_cubit/menu_cubit.dart + cubit_demo.dart",
+          "characters": 2063
+        },
+        {
+          "pdf_page": 61,
+          "heading": "COMPARE · THE ANSWER | Do they all have Consumer, Builder and Listener? | YES in idea: all have the 5 roles. Only the names change.",
+          "characters": 1446
+        },
+        {
+          "pdf_page": 62,
+          "heading": "COMPARE · PROS & CONS | Each package in one line | Package Pros Cons Use it when…",
+          "characters": 803
+        },
+        {
+          "pdf_page": 63,
+          "heading": "COMPARE | Same job, different amounts of structure | Less structure · less code · fast start More structure · more code · easier to audit",
+          "characters": 975
+        }
+      ]
+    },
+    {
+      "id": "LC",
+      "path": "lecs/5-appLifecycle (1).pdf",
+      "pages": 11,
+      "sha256": "d0fe9e9edcd9d540e371323e0ac2f487742cf67c36bb643a9304a70e9f20f185",
+      "extraction": "sources/LC.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 46
+        },
+        {
+          "pdf_page": 2,
+          "heading": "CSE431 | Mobile Programming | Fall 2026",
+          "characters": 85
+        },
+        {
+          "pdf_page": 3,
+          "heading": "The app lifecycle | What the operating system does to your app when the user leaves it, with real device logs | CSE431 Mobile Programming · Module 4 3",
+          "characters": 205
+        },
+        {
+          "pdf_page": 4,
+          "heading": "LIFECYCLE · 1 | Five states, one enum: AppLifecycleState | Module 3 introduced them; today we watch them fire on a real device",
+          "characters": 1026
+        },
+        {
+          "pdf_page": 5,
+          "heading": "LIFECYCLE · 2 | Listening to lifecycle changes | AppLifecycleListener (Flutter 3.13+) gives one callback per transition; the logs on the next slides come from it",
+          "characters": 2468
+        },
+        {
+          "pdf_page": 6,
+          "heading": "LIFECYCLE · 3 | Scenario 1: pressing the Home button | App started, then the user presses Home",
+          "characters": 1230
+        },
+        {
+          "pdf_page": 7,
+          "heading": "LIFECYCLE · 4 | Scenario 2: bringing the app back | Continuing from scenario 1: the user reopens the app",
+          "characters": 1220
+        },
+        {
+          "pdf_page": 8,
+          "heading": "LIFECYCLE · 5 | Scenario 3: pressing Back until the app closes | A fresh start, then Back: a different ending from scenario 1",
+          "characters": 1211
+        },
+        {
+          "pdf_page": 9,
+          "heading": "LIFECYCLE · 6 | Three scenarios, side by side | The same states, reaching different endings depending on how the user leaves",
+          "characters": 1053
+        },
+        {
+          "pdf_page": 10,
+          "heading": "CSE431 Mobile Programming · Module 4",
+          "characters": 36,
+          "visual_note": "Visual transcription (original PDF image inspected): Flutter App Lifecycle vs. Widget Lifecycle. App lifecycle describes the entire application: resumed, inactive, hidden, paused, detached. Widget lifecycle describes a specific widget/screen. StatelessWidget: constructor → build; no initState/dispose. StatefulWidget: createState → initState (once) → didChangeDependencies → build (many times); didUpdateWidget when the parent updates; dispose when removed. This is a comparison diagram, not a mandatory complete chain on every build."
+        },
+        {
+          "pdf_page": 11,
+          "heading": "CSE431 Mobile Programming · Module 4",
+          "characters": 36,
+          "visual_note": "Visual transcription (original PDF image inspected): resumed (visible, receiving input) → inactive (transitioning; input not delivered) → hidden (not visible, still running) → paused (in the background, not executing). Illustrations emphasize loss of input and visibility. Read with PDF pp.4–9 for the five-state enum, detached, and observed scenarios; the drawing is simplified."
+        }
+      ]
+    },
+    {
+      "id": "S1",
+      "path": "labs/Lab_1_Sheet.pdf",
+      "pages": 8,
+      "sha256": "1a0d1881d2bed1dfb3cc15cec1e958469c8533c98d6f57015d46fe016bb37b06",
+      "extraction": "sources/S1.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE431 · MOBILE PROGRAMMING · FALL2026 | Lab 1 | Dart Foundations, Flutter Environment Setup & Your First Interactive Screen",
+          "characters": 451
+        },
+        {
+          "pdf_page": 2,
+          "heading": "Part A — Environment Setup | Complete every step below before starting the Dart tasks in Part B. Take a screenshot of your own terminal output at | Steps 1 and 5.",
+          "characters": 959
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Note: it's common to see an [✗] or [!] next to Android toolchain the first time — that's expected before Step 2 | is complete. Re-run flutter doctor after installing Android Studio. | There is no need to install Visual Studio, we ",
+          "characters": 1027
+        },
+        {
+          "pdf_page": 4,
+          "heading": "1. In Android Studio, open Settings → SDK Manager. | Figure A4 — Opening SDK Manager to install required SDKs. | 2. If not installed; Install the following:",
+          "characters": 624
+        },
+        {
+          "pdf_page": 5,
+          "heading": "Step 4 — Create and launch an emulator | 1. In Android Studio, open Tools → Device Manager. | 2. Click + Create Device, choose a phone definition (e.g. Pixel 7), and click Next.",
+          "characters": 652
+        },
+        {
+          "pdf_page": 6,
+          "heading": "4. Click the play (▶) icon next to your new device to launch the emulator, and wait for it to fully boot. | Figure A8— The Device Manager, with a device ready to launch. | Step 5 — Create and run the default Flutter app",
+          "characters": 706
+        },
+        {
+          "pdf_page": 7,
+          "heading": "Part B — Dart Language Tasks | • Complete the following tasks in order — later tasks may reuse variables and values from earlier ones. | • Each task lists its requirements first.",
+          "characters": 1941
+        },
+        {
+          "pdf_page": 8,
+          "heading": "Task 3: Functions | Requirements | 1. Define a function, bool isEven(int n), that returns true if n is even and false otherwise. Test it with at least",
+          "characters": 805
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "path": "labs/Lab_2.pdf",
+      "pages": 5,
+      "sha256": "66fccb3ffb3402f5786598e84c79e9b6a46858a5a6f87b70149c96012c13529d",
+      "extraction": "sources/S2.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE 431 · MOBILE PROGRAMMING · FALL 2026 | Lab 2 | UI Foundations, Theming, Widget Lifecycle, Responsive Layout & Navigation",
+          "characters": 978
+        },
+        {
+          "pdf_page": 2,
+          "heading": "1. What You Will Build | By the end of this lab your app will have two screens. Tapping the button on the first screen opens the | second one. Keep this picture in mind as you work — every task adds one piece of it.",
+          "characters": 1082
+        },
+        {
+          "pdf_page": 3,
+          "heading": "ℹ️ GOOD TO KNOW | Project names must be lowercase with underscores (e.g. cine_scope_app). Names like CineScope | or my-app will be rejected.",
+          "characters": 1906
+        },
+        {
+          "pdf_page": 4,
+          "heading": "Task 2 Requirements | 1. Convert WanderlyApp into a StatefulWidget. In its State class, add a field ThemeMode | _themeMode = ThemeMode.light; and a method _toggleTheme() that switches between",
+          "characters": 1534
+        },
+        {
+          "pdf_page": 5,
+          "heading": "ℹ️ GOOD TO KNOW | Think of navigation as a stack of cards. Navigator.push puts a new screen on top. The back arrow | in the AppBar (added automatically) or the phone's Back button removes it, showing the Start",
+          "characters": 791
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "path": "labs/Lab_3.pdf",
+      "pages": 6,
+      "sha256": "e3445d659d7ba6154cfc13f37564b88c13f49d1ab502dd6a44e1d1c516cbf9e0",
+      "extraction": "sources/S3.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE 431 · MOBILE PROGRAMMING · FALL 2026 | Lab 3 | Forms, Validation & Fetching Data",
+          "characters": 1074
+        },
+        {
+          "pdf_page": 2,
+          "heading": "1. Introduction | In Lab 2, tapping “Start Exploring” on your Start Screen navigated straight to your Destinations Directory. That was | always a placeholder wiring, not the finished flow — this lab puts a real Sign Up form in bet",
+          "characters": 1141
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Part A — Forms, Keys & Validators (Tasks 1–5) | Task 1 — Create the Sign Up Screen, and Set Up Its Controllers | ↻ ACCUMULATIVE STEP This is a brand-new screen and a brand-new StatefulWidget — it doesn't yet replace",
+          "characters": 3114
+        },
+        {
+          "pdf_page": 4,
+          "heading": "Task 4 — Validate on Submit, and Rewire the Start Screen | Task 4 Requirements | 1. In SignUpScreen, change the Continue button's onPressed to call _formKey.currentState!.validate() first.",
+          "characters": 1266
+        },
+        {
+          "pdf_page": 5,
+          "heading": "Part B — Fetching Data From the Internet (Tasks 6–8) | 🎨 MAKE IT YOURS This part is based on the following API: | https://countries.dev/countries?fields=name,capital,region,population,alpha2Code — it's free and needs no sign-",
+          "characters": 2570
+        },
+        {
+          "pdf_page": 6,
+          "heading": "2. Override initState() to call super.initState(), then a new fetchDestinations() method. | 3. fetchDestinations() is async: inside a try block, await Dio().get() on | https://countries.dev/countries?fields=name,capital,region,pop",
+          "characters": 2012
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "path": "labs/Lab_4.pdf",
+      "pages": 5,
+      "sha256": "68e744b1e8aa4192028fd1e044e50a7feac4ec4037bb98f0919808873d42421c",
+      "extraction": "sources/S4.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE 431 · MOBILE PROGRAMMING · FALL 2026 | Lab 4 | Local Storage With SharedPreferences & SQLite",
+          "characters": 1171
+        },
+        {
+          "pdf_page": 2,
+          "heading": "1. Introduction | Your Directory cards have shown an unfilled heart icon since Lab 2 — purely decorative, doing nothing when tapped. This | lab makes it real: tapping it marks a destination as saved, that choice is written to the ",
+          "characters": 834
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Part A | Task 1 — Add a Working Favorite Toggle | Before saving anything to disk, get favoriting working purely in memory: tapping a heart should fill it in, and tapping again",
+          "characters": 2858
+        },
+        {
+          "pdf_page": 4,
+          "heading": "Task 4 — Cache Destinations Locally With SQLite | Run this task on an Android emulator or a real phone: sqflite does not support Flutter Web, so in Chrome Task | 4 will fail. Everything else in this lab works on any platform.",
+          "characters": 3285
+        },
+        {
+          "pdf_page": 5,
+          "heading": "Part B | Task 5— Move the Logic Into a ViewModel (MVVM) | Your screen now loads favorites, reads the cache, fetches from the network and saves — all inside one State class. This is the",
+          "characters": 3118
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "path": "labs/Lab_5.pdf",
+      "pages": 7,
+      "sha256": "f303a20bb6590752f1542dbd4bb68bf51d113fe19f7b7406ae4c6deb9d469e66",
+      "extraction": "sources/S5.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE 431 · MOBILE PROGRAMMING · FALL 2026 | Lab 5 | Cloud Services With Firebase: Firestore & Realtime Database",
+          "characters": 1042
+        },
+        {
+          "pdf_page": 2,
+          "heading": "1. Introduction | Since Lab 3, your Sign Up form has validated a name, an email, a phone number, and a travel style — then handed them | straight to WelcomeScreen and nowhere else. The moment the app closes, that data is gone, and",
+          "characters": 1412
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Task 1 — Add Firebase to Your Project | Everything in this lab depends on a real Firebase project being connected first. This is purely setup — a few Console clicks, a | few terminal commands and a few lines in main.dart, and thre",
+          "characters": 2371
+        },
+        {
+          "pdf_page": 4,
+          "heading": "Task 2 Requirements | 1. Create lib/screens/auth_screen.dart: a StatefulWidget AuthScreen with a Form, an email field, a password field | (obscureText: true) and a bool _isLogin that a TextButton toggles between “Sign in” and “Cre",
+          "characters": 3092
+        },
+        {
+          "pdf_page": 5,
+          "heading": "Task 4 Requirements | 1. Create a StatefulWidget, ProfileScreen, with a Scaffold and an AppBar titled “My Profile”. | 2. In its State declare Map<String, dynamic>? profile, a bool loaded = false and a",
+          "characters": 4033
+        },
+        {
+          "pdf_page": 6,
+          "heading": "Task 6 Requirements | 1. Write lib/data/last_seen.dart with String lastSeenText(int? millis, {DateTime? now}) returning “never seen”, “just | now”, “N min ago”, “N h ago” or “N d ago”. Keep it a plain function with no Flutter or F",
+          "characters": 2942
+        },
+        {
+          "pdf_page": 7,
+          "heading": "Task 7 Requirements (bonus) | 1. Write a pure function chatIdFor(String a, String b) that returns the two uids sorted and joined with an underscore, | so chatIdFor(x, y) == chatIdFor(y, x).",
+          "characters": 2073
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "path": "labs/Lab_6.pdf",
+      "pages": 4,
+      "sha256": "2dc96b6e28c5b91d384ccee166664507d7ce4ae5baaae670fcdf4551aec4f3ec",
+      "extraction": "sources/S6.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "CSE 431 · MOBILE PROGRAMMING · FALL 2026 | Lab 6 | Sensors, Location & Google Map",
+          "characters": 799
+        },
+        {
+          "pdf_page": 2,
+          "heading": "1. Introduction | Until now your app has only known what you typed into it and what a server told it. Phones know much more than that: how | they're being moved, where they are, and what's in front of their camera. This lab connec",
+          "characters": 901
+        },
+        {
+          "pdf_page": 3,
+          "heading": "Task 1 — Build the Sensor Lab Screen | Task 1 Requirements | 1. Create a StatelessWidget, SensorLabScreen, with a Scaffold, an AppBar titled “Sensor Lab,” and a Column in a",
+          "characters": 2669
+        },
+        {
+          "pdf_page": 4,
+          "heading": "Task 3 — Shake to Surprise Me | Task 3 Requirements | 1. In _DestinationsScreenState, declare a StreamSubscription<AccelerometerEvent>? _shakeSub, an _offsets list,",
+          "characters": 2665
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "path": "labs-explain/CSE431 Lab 1 - Dart Foundations.pdf",
+      "pages": 28,
+      "sha256": "c057c03ae8a2ec5f6895c875538e0f3a565cf6c115b5a3078bd45d498b162d10",
+      "extraction": "sources/E1.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "C S E 4 3 1 · M O BI L E P R O G R A M M I N G · F A L L 2 0 2 6 | Lab 1 — Dart Foundations | {}",
+          "characters": 316
+        },
+        {
+          "pdf_page": 2,
+          "heading": "TO D AY' S LA B | Three tasks, three short parts | 01 02 03",
+          "characters": 754
+        },
+        {
+          "pdf_page": 3,
+          "heading": "01 | PART ONE | Running Dart",
+          "characters": 176
+        },
+        {
+          "pdf_page": 4,
+          "heading": "TA SK 1 · SET UP | Two ways to run Dart | Pick one — today we use DartPad so nobody waits on installs.",
+          "characters": 626
+        },
+        {
+          "pdf_page": 5,
+          "heading": "TA S K 1 · F I R S T P R O GR A M | Every program starts at main() | Dart looks for main() and runs the statements inside it, top to bottom.",
+          "characters": 875
+        },
+        {
+          "pdf_page": 6,
+          "heading": "02 | PART T WO | Variables & collections",
+          "characters": 204
+        },
+        {
+          "pdf_page": 7,
+          "heading": "T A S K 2 · V A R I A B L ES | The four everyday types | Write the type, a name, then = and a value.",
+          "characters": 824
+        },
+        {
+          "pdf_page": 8,
+          "heading": "TA SK 2 · P RINTING | String interpolation | Put values inside a string instead of joining pieces with +.",
+          "characters": 1089
+        },
+        {
+          "pdf_page": 9,
+          "heading": "TA SK 2 · C ON S TAN T S | var, final and const | Choose based on whether the value can change, and when it is known.",
+          "characters": 954
+        },
+        {
+          "pdf_page": 10,
+          "heading": "TA S K 2 · S T R I N GS | Multi-line strings | Three quotes keep the line breaks exactly as you type them.",
+          "characters": 1095
+        },
+        {
+          "pdf_page": 11,
+          "heading": "TA SK 2 · ENUM | enum: a fixed set of named values | Use it when a value can only be one of a known list of options.",
+          "characters": 931
+        },
+        {
+          "pdf_page": 12,
+          "heading": "T A S K 2 · R U N ES | Emoji and symbols with Runes | Some characters (like emoji) need a Unicode code point, not a single 16-bit unit.",
+          "characters": 1041
+        },
+        {
+          "pdf_page": 13,
+          "heading": "T A S K 2 · C O L L E C T IO N S | Three ways to store many values | The <type> part makes the collection strongly typed: Set<int> accepts only ints.",
+          "characters": 650
+        },
+        {
+          "pdf_page": 14,
+          "heading": "TA SK 2 · SET | Set<int>: duplicates disappear | Adding the same value twice keeps only one copy.",
+          "characters": 871
+        },
+        {
+          "pdf_page": 15,
+          "heading": "TA SK 2 · M AP | Map<String, dynamic>: mixed values | String keys, and values of any type — text, numbers, enums, even lists.",
+          "characters": 1045
+        },
+        {
+          "pdf_page": 16,
+          "heading": "TA SK 2 · L O OP S | The for-in loop | Runs the body once for every item in a collection.",
+          "characters": 818
+        },
+        {
+          "pdf_page": 17,
+          "heading": "Y OU R TUR N · TAS K 2 | Basic syntax & variables | Open the lab sheet, Part B — Task 2. Each requirement maps to one idea from today.",
+          "characters": 1188
+        },
+        {
+          "pdf_page": 18,
+          "heading": "TA SK 2 · WAT CH O UT | Common mistakes | Check these first when your program won't compile or prints the wrong thing.",
+          "characters": 819
+        },
+        {
+          "pdf_page": 19,
+          "heading": "03 | PART T HREE | Functions",
+          "characters": 197
+        },
+        {
+          "pdf_page": 20,
+          "heading": "TA SK 3 · F UNC TIO NS | Anatomy of a function | Return type, name, parameters, body.",
+          "characters": 787
+        },
+        {
+          "pdf_page": 21,
+          "heading": "TA SK 3 · F UNC TIO NS | Arrow syntax => | A shortcut for a function whose body is a single expression.",
+          "characters": 855
+        },
+        {
+          "pdf_page": 22,
+          "heading": "TA SK 3 · P ARAM ETERS | Named parameters, required and defaults | Callers pass values by name, in any order.",
+          "characters": 819
+        },
+        {
+          "pdf_page": 23,
+          "heading": "T A S K 3 · O P ER A T O R S | Operators you'll need today | Arithmetic gives a number; comparisons give a bool.",
+          "characters": 813
+        },
+        {
+          "pdf_page": 24,
+          "heading": "T A S K 3 · D EC I S I O N S | if / else | Run one block or the other depending on a condition.",
+          "characters": 844
+        },
+        {
+          "pdf_page": 25,
+          "heading": "Y OU R TUR N · TAS K 3 | Functions | Open the lab sheet, Part B — Task 3. Test every function from main().",
+          "characters": 738
+        },
+        {
+          "pdf_page": 26,
+          "heading": "TA SK 3 · WAT CH O UT | Common mistakes | Most errors in this task are at the call site.",
+          "characters": 697
+        },
+        {
+          "pdf_page": 27,
+          "heading": "WRAP-UP | Today's Dart on one slide | Idea Syntax",
+          "characters": 904
+        },
+        {
+          "pdf_page": 28,
+          "heading": "B E FO R E YO U L E AVE | Checklist | Task 2 runs and prints every value, with no duplicates in the weights",
+          "characters": 275
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "path": "labs-explain/Lab 2.pdf",
+      "pages": 52,
+      "sha256": "a3f1fa45b9c03b8cbe9eda425f3729f358b795607bb1027e014556d6b526bf44",
+      "extraction": "sources/E2.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "9:41 | C S E 4 3 1 · M O B I L E P R O G R A M M I N G · FA L L 2 0 2 6 | 9:41",
+          "characters": 2037
+        },
+        {
+          "pdf_page": 2,
+          "heading": "TO DAY ' S L A B | Five short parts, two screens, one bonus | 01 02 03 04 05",
+          "characters": 1034
+        },
+        {
+          "pdf_page": 3,
+          "heading": "W H AT YO U ' L L B U I L D | Two screens. One button connects them. | M A K E I T YO U R S — 4 R U L E S",
+          "characters": 2504
+        },
+        {
+          "pdf_page": 4,
+          "heading": "O N E P R O J E C T, E V E RY W E E K | This lab starts a series of accumulative labs. | Lab 2 Lab 3 Lab 4 … Capstone",
+          "characters": 900
+        },
+        {
+          "pdf_page": 5,
+          "heading": "L I VE DEMO APP | I build ReadNest. You build your own app. | Same widgets, different look. Copy the technique, not the text.",
+          "characters": 1827
+        },
+        {
+          "pdf_page": 6,
+          "heading": "01 | PA RT O N E · TA S K 1 | UI foundations",
+          "characters": 196
+        },
+        {
+          "pdf_page": 7,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | Everything is a widget | Widgets nest inside each other and form a tree. Hover a widget to find it on the screen.",
+          "characters": 1018
+        },
+        {
+          "pdf_page": 8,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | From main() to the first screen | import 'package:flutter/material.dart';",
+          "characters": 914
+        },
+        {
+          "pdf_page": 9,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | Anatomy of a StatelessWidget | extends StatelessWidget",
+          "characters": 1086
+        },
+        {
+          "pdf_page": 10,
+          "heading": "PA RT 1 · TA S K 1 , R E Q U I R E M E N T 3 | Hide the DEBUG banner | A named parameter on MaterialApp.",
+          "characters": 1535
+        },
+        {
+          "pdf_page": 11,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | Scaffold: the skeleton of a page | Scaffold(",
+          "characters": 2465
+        },
+        {
+          "pdf_page": 12,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | Center + Column: stack things in the middle | 9:41",
+          "characters": 1687
+        },
+        {
+          "pdf_page": 13,
+          "heading": "PA RT 1 · U I FO U N DAT I O N S | The badge, the text and the icon | Option A — CircleAvatar Big bold title",
+          "characters": 1322
+        },
+        {
+          "pdf_page": 14,
+          "heading": "PA RT 1 · TA S K 1 , R E Q U I R E M E N T 5 | ElevatedButton | Browse Books ← onPressed: () {}",
+          "characters": 757
+        },
+        {
+          "pdf_page": 15,
+          "heading": "LIVE DEMO 1 | Build the ReadNest start screen | 9:41",
+          "characters": 790
+        },
+        {
+          "pdf_page": 16,
+          "heading": "YO U R T U R N · TA S K 1 | Build the Start Screen | Open the lab sheet, Task 1. Your app, your colors.",
+          "characters": 1475
+        },
+        {
+          "pdf_page": 17,
+          "heading": "02 | PA RT T WO · TA S K 3 | Lists & navigation",
+          "characters": 195
+        },
+        {
+          "pdf_page": 18,
+          "heading": "PA RT 2 · L I S T S | Sample data: a List of Maps | Each Map is one item. The List holds them in order.",
+          "characters": 1037
+        },
+        {
+          "pdf_page": 19,
+          "heading": "PA RT 2 · L I S T S | ListView.builder builds items as you scroll | Drag the slider to scroll. Only the items that come on screen get built.",
+          "characters": 2190
+        },
+        {
+          "pdf_page": 20,
+          "heading": "PA RT 2 · L I S T S | Card + ListTile: one row of the list | leading title Card",
+          "characters": 779
+        },
+        {
+          "pdf_page": 21,
+          "heading": "PA RT 2 · L I S T S | AppBar: title + a free back arrow | 9:41",
+          "characters": 1288
+        },
+        {
+          "pdf_page": 22,
+          "heading": "PA RT 2 · N AV I G AT I O N | Navigation is a stack of pages | Push puts a page on top. Back removes it. Try it: tap the phone or the buttons.",
+          "characters": 1051
+        },
+        {
+          "pdf_page": 23,
+          "heading": "PA RT 2 · TA S K 3 , R E Q U I R E M E N T 3 | Navigator.push in code | Navigator.push(...)",
+          "characters": 1317
+        },
+        {
+          "pdf_page": 24,
+          "heading": "PA RT 2 · O P T I O N A L , R E C O M M E N D E D | One file per screen | // lib/main.dart",
+          "characters": 878
+        },
+        {
+          "pdf_page": 25,
+          "heading": "LIVE DEMO 2 | Add the books list and open it | 9:41",
+          "characters": 1351
+        },
+        {
+          "pdf_page": 26,
+          "heading": "YO U R T U R N · TA S K 3 | Add the list screen and navigate to it | Open the lab sheet, Task 3. (Task 2 is the bonus — we do it at the end.)",
+          "characters": 2251
+        },
+        {
+          "pdf_page": 27,
+          "heading": "03 | PA RT T H R E E · N E W C O N C E P T | SafeArea",
+          "characters": 203
+        },
+        {
+          "pdf_page": 28,
+          "heading": "PA RT 3 · S A F E A R E A | The problem: the phone draws on top of your app | Modern phones run apps edge to edge. Without protection, content slides under the status bar, the camera and the",
+          "characters": 1752
+        },
+        {
+          "pdf_page": 29,
+          "heading": "PA RT 3 · S A F E A R E A | Rotate the phone: the camera moves to the side | Explore Books",
+          "characters": 1024
+        },
+        {
+          "pdf_page": 30,
+          "heading": "PA RT 3 · S A F E A R E A | Using SafeArea: wrap the body | body: SafeArea(child: ...)",
+          "characters": 1267
+        },
+        {
+          "pdf_page": 31,
+          "heading": "LIVE DEMO 3 | Break it, then fix it with SafeArea | Explore",
+          "characters": 1987
+        },
+        {
+          "pdf_page": 32,
+          "heading": "04 | PA RT FO U R · N E W C O N C E P T | Navigation with go_router",
+          "characters": 212
+        },
+        {
+          "pdf_page": 33,
+          "heading": "PA RT 4 · G O_ R O U T E R | Why a router? | Same two screens — two ways to describe how to reach them.",
+          "characters": 1023
+        },
+        {
+          "pdf_page": 34,
+          "heading": "PA RT 4 · G O_ R O U T E R | Step 1: add the package | 2. It is added to pubspec.yaml:",
+          "characters": 866
+        },
+        {
+          "pdf_page": 35,
+          "heading": "PA RT 4 · G O_ R O U T E R | Step 2: describe your routes | final GoRouter _router = GoRouter(",
+          "characters": 1533
+        },
+        {
+          "pdf_page": 36,
+          "heading": "PA RT 4 · G O_ R O U T E R | context.go vs context.push | Try both and watch the stack.",
+          "characters": 1100
+        },
+        {
+          "pdf_page": 37,
+          "heading": "LIVE DEMO 4 | Switch ReadNest to go_router | 9:41",
+          "characters": 1265
+        },
+        {
+          "pdf_page": 38,
+          "heading": "YO U R T U R N · T RY I T | Switch your app to go_router | The lab sheet's “Try — go_router” box. Do it after Task 3 works and is committed.",
+          "characters": 852
+        },
+        {
+          "pdf_page": 39,
+          "heading": "05 | PA RT F I V E · N E W C O N C E P T + B O N U S TA S K 2 | Themes: light & dark",
+          "characters": 263
+        },
+        {
+          "pdf_page": 40,
+          "heading": "PA RT 5 · T H E M E S | ThemeData: pick one seed color, get a whole palette | Tap a seed. Flutter generates matching colors for light and dark.",
+          "characters": 2099
+        },
+        {
+          "pdf_page": 41,
+          "heading": "PA RT 5 · T H E M E S | theme, darkTheme and themeMode | Give MaterialApp both looks. themeMode decides which one is used.",
+          "characters": 1466
+        },
+        {
+          "pdf_page": 42,
+          "heading": "PA RT 5 · T H E M E S | Read colors from the theme, not hard-coded values | Switch the mode and compare the two start screens.",
+          "characters": 1896
+        },
+        {
+          "pdf_page": 43,
+          "heading": "PA RT 5 · B O N U S , TA S K 2 | To switch at runtime, the app needs state | StatelessWidget StatefulWidget",
+          "characters": 999
+        },
+        {
+          "pdf_page": 44,
+          "heading": "PA RT 5 · W I D G E T L I F E C YC L E | The lifecycle of a State | Tap the button and follow the steps.",
+          "characters": 1129
+        },
+        {
+          "pdf_page": 45,
+          "heading": "PA RT 5 · B O N U S , TA S K 2 | _toggleTheme with setState | Tap “Toggle theme” on the phone.",
+          "characters": 1251
+        },
+        {
+          "pdf_page": 46,
+          "heading": "PA RT 5 · B O N U S , TA S K 2 | The button lives in StartScreen. The state lives in the app. | Pass the function down as a constructor parameter.",
+          "characters": 1375
+        },
+        {
+          "pdf_page": 47,
+          "heading": "PA RT 5 · B O N U S , TA S K 2 | Let Android Studio convert it for you | class ReadNestApp extends StatelessWidget { Wrap with widget…",
+          "characters": 721
+        },
+        {
+          "pdf_page": 48,
+          "heading": "LIVE DEMO 5 | Themes + the toggle (bonus) | 9:41 9:41",
+          "characters": 1101
+        },
+        {
+          "pdf_page": 49,
+          "heading": "B O N U S · TA S K 2 | Add a light and dark theme | Open the lab sheet, Task 2. Do it only after Task 3 works and is committed.",
+          "characters": 1570
+        },
+        {
+          "pdf_page": 50,
+          "heading": "WATC H O U T | Common mistakes today | Check these first when something doesn't compile or doesn't change.",
+          "characters": 958
+        },
+        {
+          "pdf_page": 51,
+          "heading": "WRAP-UP | Today on one slide | Goal Widget / technique",
+          "characters": 1043
+        },
+        {
+          "pdf_page": 52,
+          "heading": "B E FO R E YO U L E AV E | Checklist | Task 1: the start screen runs, no debug banner",
+          "characters": 379
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "path": "labs-explain/Lab 3.pdf",
+      "pages": 56,
+      "sha256": "84c7dc1e95918a93a741b1b8451ac8101dd7f3efdbe1bfad9f74e6c75ed02352",
+      "extraction": "sources/E3.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "C S E 4 3 1 · M O B I L E P R O G R A M M I N G · FA L L 2 0 2 6 9:41 | e | Create Your Profil",
+          "characters": 4349
+        },
+        {
+          "pdf_page": 2,
+          "heading": "WHERE WE'RE GOING | Two new screens in the middle of the flow | 9:41 9:41",
+          "characters": 5644
+        },
+        {
+          "pdf_page": 3,
+          "heading": "T O DAY ' S L A B | Two parts from the sheet, one new idea in between, one | bonus",
+          "characters": 1198
+        },
+        {
+          "pdf_page": 4,
+          "heading": "LIVE DEMO APP | ReadNest grows too | Same app as Lab 2. Same steps as yours, different content.",
+          "characters": 2387
+        },
+        {
+          "pdf_page": 5,
+          "heading": "A | PA R T A · TA S K S 1 – 5 | Forms & validation",
+          "characters": 172
+        },
+        {
+          "pdf_page": 6,
+          "heading": "PA R T A · TA S K 2 | TextFormField: a text box that can validate itself | TextFormField(",
+          "characters": 1440
+        },
+        {
+          "pdf_page": 7,
+          "heading": "PA R T A · TA S K 1 | TextEditingController: the field's memory | Type in the phone. The controller always knows the current text.",
+          "characters": 1139
+        },
+        {
+          "pdf_page": 8,
+          "heading": "PA R T A · TA S K 1 | Controllers and the form key live in the State | Widget State",
+          "characters": 890
+        },
+        {
+          "pdf_page": 9,
+          "heading": "PA R T A · TA S K 1 | A controller's life: create → use → dispose | Press play and follow it.",
+          "characters": 1387
+        },
+        {
+          "pdf_page": 10,
+          "heading": "PA R T A · TA S K 2 | Form + GlobalKey: check every field with one call | final _formKey = GlobalKey<FormState>(); _formKey.currentState!.validate()",
+          "characters": 979
+        },
+        {
+          "pdf_page": 11,
+          "heading": "PA R T A · TA S K 2 | A validator is just a function | Pick a field and type. null = OK. A String = the error to show.",
+          "characters": 1145
+        },
+        {
+          "pdf_page": 12,
+          "heading": "PA R T A · TA S K 2 | The four checks the sheet asks for | Field labelText Rejects when… Message",
+          "characters": 956
+        },
+        {
+          "pdf_page": 13,
+          "heading": "PA R T A · N I C E T O H AV E | Show the right keyboard | TextInputType.text TextInputType.emailAddress TextInputType.phone",
+          "characters": 1018
+        },
+        {
+          "pdf_page": 14,
+          "heading": "LIVE DEMO 1 | Sign Up screen: controllers, Form, validators | 9:41",
+          "characters": 1337
+        },
+        {
+          "pdf_page": 15,
+          "heading": "YO U R T U R N · TA S K S 1 & 2 | Sign Up screen with validated fields | Open the lab sheet, Part A, Tasks 1 and 2.",
+          "characters": 2440
+        },
+        {
+          "pdf_page": 16,
+          "heading": "PA R T A · TA S K 3 | Move the validators into a reusable class | Same checks, new home. The fields just point to them.",
+          "characters": 2203
+        },
+        {
+          "pdf_page": 17,
+          "heading": "YO U R T U R N · TA S K 3 | Extract validators into a reusable class | Open the lab sheet, Task 3.",
+          "characters": 1303
+        },
+        {
+          "pdf_page": 18,
+          "heading": "PA R T A · TA S K 4 | Validate everything when the user taps Continue | Try it: tap Continue empty, then fill the form and tap again.",
+          "characters": 1550
+        },
+        {
+          "pdf_page": 19,
+          "heading": "PA R T A · TA S K S 4 – 5 | Carry the name to the Welcome screen | _nameController.text",
+          "characters": 1077
+        },
+        {
+          "pdf_page": 20,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 3 | Rewire the Start button: one word changes | Lab 2 Lab 3",
+          "characters": 1185
+        },
+        {
+          "pdf_page": 21,
+          "heading": "PA R T A · TA S K 5 | WelcomeScreen: greet, then reconnect to the Directory | 9:41",
+          "characters": 1503
+        },
+        {
+          "pdf_page": 22,
+          "heading": "LIVE DEMO 2 | Validate, navigate, welcome | 9:41",
+          "characters": 864
+        },
+        {
+          "pdf_page": 23,
+          "heading": "YO U R T U R N · TA S K S 4 & 5 | Validate on submit, Welcome screen, rewire Start | Open the lab sheet, Tasks 4 and 5.",
+          "characters": 1510
+        },
+        {
+          "pdf_page": 24,
+          "heading": "W AT C H O U T | Common mistakes | Part A — check these first.",
+          "characters": 837
+        },
+        {
+          "pdf_page": 25,
+          "heading": "⏳ | N E W C O N C E P T · B E F O R E PA R T B | Future, async & await",
+          "characters": 200
+        },
+        {
+          "pdf_page": 26,
+          "heading": "F U T U R E · A SY N C · A W A I T | Waiting for the network: two ways | Press “Fetch” and watch both phones for 3 seconds.",
+          "characters": 1169
+        },
+        {
+          "pdf_page": 27,
+          "heading": "F U T U R E · A SY N C · A W A I T | A Future is a promise of a value later | Like a receipt at a restaurant: you get it now, the food comes later — or the kitchen says sorry.",
+          "characters": 1148
+        },
+        {
+          "pdf_page": 28,
+          "heading": "F U T U R E · A SY N C · A W A I T | Two keywords | async",
+          "characters": 1189
+        },
+        {
+          "pdf_page": 29,
+          "heading": "F U T U R E · A SY N C · A W A I T | Follow the execution order | Press “Next step”. Watch which line runs and what gets printed.",
+          "characters": 716
+        },
+        {
+          "pdf_page": 30,
+          "heading": "F U T U R E · A SY N C · A W A I T | Futures can fail — catch it | try { ... }",
+          "characters": 1254
+        },
+        {
+          "pdf_page": 31,
+          "heading": "LIVE DEMO | Futures in DartPad (no Flutter) | 1 Open dartpad.dev and paste futures_playground.dart",
+          "characters": 884
+        },
+        {
+          "pdf_page": 32,
+          "heading": "B | PA R T B · TA S K S 6 – 8 | Fetching data from the internet",
+          "characters": 150
+        },
+        {
+          "pdf_page": 33,
+          "heading": "PA R T B · H O W I T W O R K S | Your app asks, a server answers | Send a request. Then try one with no internet.",
+          "characters": 478
+        },
+        {
+          "pdf_page": 34,
+          "heading": "PA R T B · TA S K 6 | Dio: an HTTP client that does the boring parts | Bare HTTP request Dio",
+          "characters": 1008
+        },
+        {
+          "pdf_page": 35,
+          "heading": "PA R T B · TA S K 6 | How JSON arrives in Dart | JSON Dart (response.data)",
+          "characters": 981
+        },
+        {
+          "pdf_page": 36,
+          "heading": "PA R T B · TA S K 6 | fromJson turns one JSON map into one Destination | Pick a country. Antarctica is real — the API sends no capital for it.",
+          "characters": 1022
+        },
+        {
+          "pdf_page": 37,
+          "heading": "PA R T B · TA S K 6 | Model the data: a Destination class | class Destination {",
+          "characters": 897
+        },
+        {
+          "pdf_page": 38,
+          "heading": "PA R T B · TA S K 6 | factory Destination.fromJson | factory Destination.fromJson(Map<String, dynamic> json) {",
+          "characters": 1367
+        },
+        {
+          "pdf_page": 39,
+          "heading": "PA R T B · TA S K 7 | The fetch loop | Open the screen. Then switch the network off and open it again.",
+          "characters": 1373
+        },
+        {
+          "pdf_page": 40,
+          "heading": "PA R T B · TA S K 7 | fetchDestinations() line by line | List<Destination> destinations = [];",
+          "characters": 1979
+        },
+        {
+          "pdf_page": 41,
+          "heading": "PA R T B · TA S K 7 | Spinner first, list when the data arrives | Widget build(BuildContext context) {",
+          "characters": 3036
+        },
+        {
+          "pdf_page": 42,
+          "heading": "PA R T B · M A K E I T YO U R S | Using a different API? Check its shape first | countries.dev — a list Open Library (ReadNest) — wrapped",
+          "characters": 961
+        },
+        {
+          "pdf_page": 43,
+          "heading": "LIVE DEMO 3 | Dio + fromJson + fetch | 9:41",
+          "characters": 628
+        },
+        {
+          "pdf_page": 44,
+          "heading": "YO U R T U R N · TA S K S 6 & 7 | Model the data and fetch it | Open the lab sheet, Part B, Tasks 6 and 7.",
+          "characters": 3127
+        },
+        {
+          "pdf_page": 45,
+          "heading": "PA R T B · TA S K 8 | Every flag is a second download — it can be slow, or fail | Pick a network, pick a mode, load the list.",
+          "characters": 1069
+        },
+        {
+          "pdf_page": 46,
+          "heading": "PA R T B · TA S K 8 | FlagImage: a reusable safe image | class FlagImage extends StatelessWidget {",
+          "characters": 1926
+        },
+        {
+          "pdf_page": 47,
+          "heading": "LIVE DEMO 4 | CoverImage: loading + error | 9:41",
+          "characters": 1326
+        },
+        {
+          "pdf_page": 48,
+          "heading": "YO U R T U R N · TA S K 8 | Handle images that fail to load | Open the lab sheet, Task 8.",
+          "characters": 3098
+        },
+        {
+          "pdf_page": 49,
+          "heading": "W AT C H O U T | Common mistakes | Part B — check these first.",
+          "characters": 929
+        },
+        {
+          "pdf_page": 50,
+          "heading": "★ | BONUS | WebView",
+          "characters": 104
+        },
+        {
+          "pdf_page": 51,
+          "heading": "BONUS · WEBVIEW | A browser inside your screen | Tap a destination on the phone.",
+          "characters": 1649
+        },
+        {
+          "pdf_page": 52,
+          "heading": "BONUS · WEBVIEW | Three pieces: package, controller, widget | class DestinationWebScreen extends StatefulWidget {",
+          "characters": 2248
+        },
+        {
+          "pdf_page": 53,
+          "heading": "BONUS · WEBVIEW | Open each destination's page inside the app | Do it only after Task 8 works and is committed.",
+          "characters": 1575
+        },
+        {
+          "pdf_page": 54,
+          "heading": "LIVE DEMO 5 | Book page in a WebView (bonus) | 9:41",
+          "characters": 886
+        },
+        {
+          "pdf_page": 55,
+          "heading": "WRAP-UP | Today on one slide | Goal Widget / technique",
+          "characters": 1050
+        },
+        {
+          "pdf_page": 56,
+          "heading": "B E F O R E YO U L E AV E | Checklist | Start → Sign Up → Welcome → Directory works end to end",
+          "characters": 446
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "path": "labs-explain/Lab 4.pdf",
+      "pages": 47,
+      "sha256": "0a1778409f4dc78b6080c9bf98582059cb8ba4e04b323b6c79ec383bbbc6e181",
+      "extraction": "sources/E4.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "C S E 4 3 1 · M O B I L E P R O G R A M M I N G · FA L L 2 0 2 6 | Lab 4 — Local Storage | 9:41",
+          "characters": 3590
+        },
+        {
+          "pdf_page": 2,
+          "heading": "W H AT YO U ' L L B U I L D | A heart that remembers, and a screen for what you saved | 9:41 9:41",
+          "characters": 2173
+        },
+        {
+          "pdf_page": 3,
+          "heading": "T O DAY ' S L A B | Four tasks, one refactor, one bonus | 1 2 3 4 5 ★",
+          "characters": 1147
+        },
+        {
+          "pdf_page": 4,
+          "heading": "LIVE DEMO APP | ReadNest gets a Reading List | Same steps as yours, different content.",
+          "characters": 1326
+        },
+        {
+          "pdf_page": 5,
+          "heading": "A | PA R T A · TA S K S 1 – 4 | Remembering things",
+          "characters": 238
+        },
+        {
+          "pdf_page": 6,
+          "heading": "PA R T A · TA S K 1 | One Set remembers which items are favorites | Tap the hearts. Watch the Set and the check that decides each icon.",
+          "characters": 1721
+        },
+        {
+          "pdf_page": 7,
+          "heading": "PA R T A · TA S K 1 | The heart: an IconButton that toggles the Set | Set<String> favoriteNames = {}; // in the State",
+          "characters": 1587
+        },
+        {
+          "pdf_page": 8,
+          "heading": "LIVE DEMO 1 | A working heart (memory only) | 9:41",
+          "characters": 1424
+        },
+        {
+          "pdf_page": 9,
+          "heading": "YO U R T U R N · TA S K 1 | Add a working favorite toggle | Open the lab sheet, Part A, Task 1.",
+          "characters": 2695
+        },
+        {
+          "pdf_page": 10,
+          "heading": "PA R T A · TA S K 2 | Memory forgets on restart. Disk doesn't. | Pick a mode, tap some hearts, then restart the app.",
+          "characters": 1472
+        },
+        {
+          "pdf_page": 11,
+          "heading": "PA R T A · TA S K 2 | SharedPreferences: a small key → value store on the phone | Good for",
+          "characters": 1136
+        },
+        {
+          "pdf_page": 12,
+          "heading": "PA R T A · TA S K 2 | SharedPreferencesAsync: every read and write is a Future | SharedPreferencesAsync()",
+          "characters": 1573
+        },
+        {
+          "pdf_page": 13,
+          "heading": "PA R T A · TA S K 2 | Load once when the screen opens. Save after every change. | @override",
+          "characters": 1619
+        },
+        {
+          "pdf_page": 14,
+          "heading": "LIVE DEMO 2 | Favorites that survive a restart | 9:41",
+          "characters": 1481
+        },
+        {
+          "pdf_page": 15,
+          "heading": "YO U R T U R N · TA S K 2 | Persist favorites with SharedPreferencesAsync | Open the lab sheet, Task 2.",
+          "characters": 3146
+        },
+        {
+          "pdf_page": 16,
+          "heading": "PA R T A · TA S K 3 | where() keeps only the items that pass a test | Press the steps in order.",
+          "characters": 1644
+        },
+        {
+          "pdf_page": 17,
+          "heading": "PA R T A · TA S K 3 | A new screen that receives the filtered list | class BucketListScreen extends StatelessWidget {",
+          "characters": 2944
+        },
+        {
+          "pdf_page": 18,
+          "heading": "LIVE DEMO 3 | My Reading List | 9:41",
+          "characters": 891
+        },
+        {
+          "pdf_page": 19,
+          "heading": "YO U R T U R N · TA S K 3 | Build the Bucket List screen | Open the lab sheet, Task 3.",
+          "characters": 1780
+        },
+        {
+          "pdf_page": 20,
+          "heading": "4 | PA R T A · TA S K 4 | Caching data with SQLite",
+          "characters": 221
+        },
+        {
+          "pdf_page": 21,
+          "heading": "PA R T A · TA S K 4 | Two tools, two jobs | SharedPreferences (Task 2) SQLite (Task 4)",
+          "characters": 1057
+        },
+        {
+          "pdf_page": 22,
+          "heading": "PA R T A · TA S K 4 | One table, one row per destination | destinations.db › table destinations",
+          "characters": 1308
+        },
+        {
+          "pdf_page": 23,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 1 | Object ⇄ Map ⇄ row | Pick a destination and follow it through.",
+          "characters": 2059
+        },
+        {
+          "pdf_page": 24,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 2 | DBHelper opens the database once, then reuses it | Call the getter a few times.",
+          "characters": 1473
+        },
+        {
+          "pdf_page": 25,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 3 | Re-fetching the same name: error or update? | Insert Egypt again with a new population.",
+          "characters": 1899
+        },
+        {
+          "pdf_page": 26,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 4 | query → rows → Destinations | query('destinations')",
+          "characters": 1097
+        },
+        {
+          "pdf_page": 27,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 5 | Show the cache first. The network wins when it answers. | Pick a situation and open the Directory.",
+          "characters": 1564
+        },
+        {
+          "pdf_page": 28,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 5 | In _DestinationsScreenState | Future<void> fetchDestinations() async {",
+          "characters": 2261
+        },
+        {
+          "pdf_page": 29,
+          "heading": "PA R T A · TA S K 4 , R E Q U I R E M E N T 6 | build(): if there's data, show it — whatever the fetch did | Set the state and see what the screen shows.",
+          "characters": 1498
+        },
+        {
+          "pdf_page": 30,
+          "heading": "PA R T A · TA S K 4 · O P T I O N A L | One batch instead of ~250 separate awaits | Required version Optional — faster",
+          "characters": 1343
+        },
+        {
+          "pdf_page": 31,
+          "heading": "LIVE DEMO 4 | Cache books in SQLite | 9:41",
+          "characters": 1582
+        },
+        {
+          "pdf_page": 32,
+          "heading": "YO U R T U R N · TA S K 4 | Cache destinations locally with SQLite | Open the lab sheet, Task 4. Android emulator or phone only.",
+          "characters": 3419
+        },
+        {
+          "pdf_page": 33,
+          "heading": "W AT C H O U T | Common mistakes | Part A — check these first.",
+          "characters": 970
+        },
+        {
+          "pdf_page": 34,
+          "heading": "B | PA R T B · TA S K 5 | Moving the logic into a ViewModel",
+          "characters": 197
+        },
+        {
+          "pdf_page": 35,
+          "heading": "PA R T B · TA S K 5 | One State class is doing five jobs | Now — the “monolith” After — MVVM",
+          "characters": 1025
+        },
+        {
+          "pdf_page": 36,
+          "heading": "PA R T B · TA S K 5 | How the screen finds out something changed | Tap a heart on the phone and follow the arrows.",
+          "characters": 1417
+        },
+        {
+          "pdf_page": 37,
+          "heading": "PA R T B · TA S K 5 , R E Q U I R E M E N T S 1 – 2 | lib/destinations_view_model.dart | class DestinationsViewModel extends ChangeNotifier {",
+          "characters": 1997
+        },
+        {
+          "pdf_page": 38,
+          "heading": "PA R T B · TA S K 5 , R E Q U I R E M E N T S 3 – 4 | The screen: create once, listen, dispose | class _DestinationsScreenState extends State<DestinationsScreen> {",
+          "characters": 1948
+        },
+        {
+          "pdf_page": 39,
+          "heading": "LIVE DEMO 5 | BooksViewModel | 9:41",
+          "characters": 1747
+        },
+        {
+          "pdf_page": 40,
+          "heading": "YO U R T U R N · TA S K 5 | Move the logic into a ViewModel (MVVM) | Open the lab sheet, Part B, Task 5.",
+          "characters": 3335
+        },
+        {
+          "pdf_page": 41,
+          "heading": "★ | BONUS | SharedPreferencesWithCache",
+          "characters": 151
+        },
+        {
+          "pdf_page": 42,
+          "heading": "BONUS | Async reads the disk every time. WithCache reads memory. | Read the favorites a few times, then read a key that isn't allowed.",
+          "characters": 2059
+        },
+        {
+          "pdf_page": 43,
+          "heading": "BONUS · REQUIREMENT 4 | Two experiments that make the difference visible | Experiment 1 — hover over getStringList Experiment 2 — read a key outside the allowList",
+          "characters": 1369
+        },
+        {
+          "pdf_page": 44,
+          "heading": "B O N U S · TA S K | Switch to SharedPreferencesWithCache and fill in the table | Only Task 2's code changes: the _prefs field, _loadFavorites(), one line in _toggleFavorite().",
+          "characters": 2114
+        },
+        {
+          "pdf_page": 45,
+          "heading": "W AT C H O U T | Common mistakes | Part B and the bonus — check these first.",
+          "characters": 976
+        },
+        {
+          "pdf_page": 46,
+          "heading": "WRAP-UP | Today on one slide | Goal Widget / technique",
+          "characters": 1013
+        },
+        {
+          "pdf_page": 47,
+          "heading": "B E F O R E YO U L E AV E | Checklist | Hearts toggle, and are still there after closing the app",
+          "characters": 465
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "path": "labs-explain/Lab5_Slides.pdf",
+      "pages": 76,
+      "sha256": "7a31db4b84a3fc3b8c9a24fbd5589af4c6bf69f55ead66eaa7666896138181fc",
+      "extraction": "sources/E5.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "9:41 | My Profile | C S E 4 3 1 · M O B I L E P R O G R A M M I N G · FA L L 2 0 2 6 9:41",
+          "characters": 2410
+        },
+        {
+          "pdf_page": 2,
+          "heading": "WHERE WE'RE GOING | Sign in first, then everything is saved under your account | 9:41",
+          "characters": 8969
+        },
+        {
+          "pdf_page": 3,
+          "heading": "THE BIG PICTURE | Two phones, one cloud, three Firebase services | Press the steps in order and watch Omar's phone.",
+          "characters": 2270
+        },
+        {
+          "pdf_page": 4,
+          "heading": "T O DAY ' S L A B | Six tasks and one bonus, in the order the data flows | 1 2 3 4 5 6 ★",
+          "characters": 1006
+        },
+        {
+          "pdf_page": 5,
+          "heading": "DEMO APP | ReadNest gets readers, profiles and Book Buddies | Same steps as yours, different names.",
+          "characters": 1617
+        },
+        {
+          "pdf_page": 6,
+          "heading": "B E F O R E W E S TA R T | Firebase has two databases. We use both, for different data. | Cloud Firestore Realtime Database",
+          "characters": 1433
+        },
+        {
+          "pdf_page": 7,
+          "heading": "1 | TA S K 1 | Add Firebase to your project",
+          "characters": 201
+        },
+        {
+          "pdf_page": 8,
+          "heading": "TA S K 1 · YO U R C H E C K L I S T | Twelve steps, in this order | The next slides show each one.",
+          "characters": 1122
+        },
+        {
+          "pdf_page": 9,
+          "heading": "TA S K 1 · C O N S O L E | In the Firebase console: one project, three switches | console.firebase.google.com · Spark (free) plan",
+          "characters": 1004
+        },
+        {
+          "pdf_page": 10,
+          "heading": "TA S K 1 · A 1 | Create the Firebase project | console.firebase.google.com · sign in with your Google account",
+          "characters": 1872
+        },
+        {
+          "pdf_page": 11,
+          "heading": "TA S K 1 · A 2 | Turn on Email/Password sign-in | Build → Authentication",
+          "characters": 1902
+        },
+        {
+          "pdf_page": 12,
+          "heading": "TA S K 1 · A 3 | Create the Realtime Database | Build → Realtime Database",
+          "characters": 1820
+        },
+        {
+          "pdf_page": 13,
+          "heading": "TA S K 1 · A 4 | Create Cloud Firestore | Build → Firestore Database",
+          "characters": 2208
+        },
+        {
+          "pdf_page": 14,
+          "heading": "TA S K 1 · O R D E R | Create the databases before flutterfire configure | Pick an order, then run the app.",
+          "characters": 1423
+        },
+        {
+          "pdf_page": 15,
+          "heading": "TA S K 1 · B | Install the tools: once per computer | In a terminal (Windows: PowerShell or cmd). Green = what you should see.",
+          "characters": 2321
+        },
+        {
+          "pdf_page": 16,
+          "heading": "TA S K 1 · C 1 – C 2 | Connect your project: two commands | From your project folder (the Terminal tab in Android Studio is fine).",
+          "characters": 1721
+        },
+        {
+          "pdf_page": 17,
+          "heading": "TA S K 1 · C 3 | Two Android problems you might see, and the fix | Build fails with a minSdk message Sign in hangs or fails on the emulator",
+          "characters": 1374
+        },
+        {
+          "pdf_page": 18,
+          "heading": "TA S K 1 · M A I N . DA R T | Connect to Firebase before runApp() | main() async",
+          "characters": 1398
+        },
+        {
+          "pdf_page": 19,
+          "heading": "DEMO 1 · RUN IT | Firebase is connected | 9:41",
+          "characters": 901
+        },
+        {
+          "pdf_page": 20,
+          "heading": "2 | TA S K 2 | Sign in and create an account",
+          "characters": 235
+        },
+        {
+          "pdf_page": 21,
+          "heading": "TA S K 2 · C O N C E P T | An account gives every traveler a uid that never changes | Sign in from different phones and compare the uid.",
+          "characters": 1313
+        },
+        {
+          "pdf_page": 22,
+          "heading": "TA S K 2 , R E Q U I R E M E N T S 1 – 2 | One form, two modes: _isLogin flips the title and the button | Tap the TextButton on the phone, or type a short password and submit.",
+          "characters": 1999
+        },
+        {
+          "pdf_page": 23,
+          "heading": "TA S K 2 , R E Q U I R E M E N T 3 | Submit: await the server, show a spinner, explain failures | Pick what happens on the server.",
+          "characters": 2585
+        },
+        {
+          "pdf_page": 24,
+          "heading": "TA S K 2 , R E Q U I R E M E N T S 4 – 5 | After sign in: returning → Welcome, new → Sign Up | Choose a path, then sign out from My Profile (Task 4) and see where you land.",
+          "characters": 2240
+        },
+        {
+          "pdf_page": 25,
+          "heading": "TA S K 2 , R E Q U I R E M E N T S 5 – 6 | Two small changes in screens you already have | Start Screen · Start Exploring SignUpScreen · email field 9:41",
+          "characters": 2742
+        },
+        {
+          "pdf_page": 26,
+          "heading": "DEMO 2 · RUN IT | Sign in and create an account | 9:41",
+          "characters": 1217
+        },
+        {
+          "pdf_page": 27,
+          "heading": "3 | TA S K 3 | Save the traveler profile in Cloud",
+          "characters": 153
+        },
+        {
+          "pdf_page": 28,
+          "heading": "TA S K 3 · C O N C E P T | One collection, one document per traveler, named by uid | 9:41",
+          "characters": 1514
+        },
+        {
+          "pdf_page": 29,
+          "heading": "TA S K 3 , R E Q U I R E M E N T S 1 – 2 | In Continue's validated branch, before Navigator.push | if (_formKey.currentState!.validate()) {",
+          "characters": 1411
+        },
+        {
+          "pdf_page": 30,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 3 | Don't await the write: Firestore keeps it and sends it later | Turn airplane mode on, pick a version, and press Continue.",
+          "characters": 1029
+        },
+        {
+          "pdf_page": 31,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 4 | The uid as document id: sign up again → replaced, not | duplicated",
+          "characters": 1007
+        },
+        {
+          "pdf_page": 32,
+          "heading": "DEMO 3 · RUN IT | Save the reader profile | Cloud Firestore",
+          "characters": 1004
+        },
+        {
+          "pdf_page": 33,
+          "heading": "4 | TA S K 4 | My Profile, live from Firestore",
+          "characters": 220
+        },
+        {
+          "pdf_page": 34,
+          "heading": "TA S K 4 · C O N C E P T | get() reads once. snapshots() keeps listening. | Pick a way to read, then edit the document in the console.",
+          "characters": 1759
+        },
+        {
+          "pdf_page": 35,
+          "heading": "TA S K 4 , R E Q U I R E M E N T S 2 – 4 | Listen in initState, cancel in dispose | Map<String, dynamic>? profile;",
+          "characters": 1592
+        },
+        {
+          "pdf_page": 36,
+          "heading": "TA S K 4 , R E Q U I R E M E N T 5 | build(): spinner, empty, or one Text per field | Pick a moment.",
+          "characters": 1254
+        },
+        {
+          "pdf_page": 37,
+          "heading": "TA S K 4 , R E Q U I R E M E N T S 6 – 7 | A person icon to open it, a logout icon to leave | popUntil(isFirst)",
+          "characters": 3169
+        },
+        {
+          "pdf_page": 38,
+          "heading": "DEMO 4 · RUN IT | My Profile, live | 9:41",
+          "characters": 1379
+        },
+        {
+          "pdf_page": 39,
+          "heading": "5 | TA S K 5 | Online and offline: presence",
+          "characters": 168
+        },
+        {
+          "pdf_page": 40,
+          "heading": "TA S K 5 · T H E P R O B L E M | A phone can vanish without telling the app | Try each event. Who writes \"offline\"?",
+          "characters": 1457
+        },
+        {
+          "pdf_page": 41,
+          "heading": "TA S K 5 , R E Q U I R E M E N T 1 | One tiny node per traveler: status/<uid> | Realtime Database",
+          "characters": 1233
+        },
+        {
+          "pdf_page": 42,
+          "heading": "TA S K 5 , R E Q U I R E M E N T 2 | On every connect: FIRST onDisconnect, ONLY THEN online | Pick an order, and cut the connection between the two writes.",
+          "characters": 1953
+        },
+        {
+          "pdf_page": 43,
+          "heading": "TA S K 5 , R E Q U I R E M E N T S 1 , 2 , 5 | PresenceService: not a widget, a background service | class PresenceService {",
+          "characters": 2296
+        },
+        {
+          "pdf_page": 44,
+          "heading": "TA S K 5 , R E Q U I R E M E N T 4 | Lifecycle: resumed → setOnline(), paused → setOffline() | class _WanderlyAppState extends State<WanderlyApp>",
+          "characters": 1757
+        },
+        {
+          "pdf_page": 45,
+          "heading": "TA S K 5 , R E Q U I R E M E N T S 3 A N D 5 | Start when signed in, stop before signing out | 1 · main(), after initializeApp 4 · the logout button (Task 4)",
+          "characters": 1499
+        },
+        {
+          "pdf_page": 46,
+          "heading": "TA S K 5 , R E Q U I R E M E N T 6 | Watch status/<uid> while you use the phone | Do this on the phone state lastSeen",
+          "characters": 1112
+        },
+        {
+          "pdf_page": 47,
+          "heading": "DEMO 5 · RUN IT | Presence | 1 services/presence_service.dart: start · setOnline · setOffline · stop",
+          "characters": 797
+        },
+        {
+          "pdf_page": 48,
+          "heading": "6 | TA S K 6 | Travel Buddies: both databases, and",
+          "characters": 242
+        },
+        {
+          "pdf_page": 49,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 1 | A plain function turns milliseconds into words | Move the slider: how long ago was lastSeen?",
+          "characters": 2067
+        },
+        {
+          "pdf_page": 50,
+          "heading": "TA S K 6 · T H E I D E A | Rows from Firestore, live presence in every row | Act on Omar's phone, watch Mona's.",
+          "characters": 2935
+        },
+        {
+          "pdf_page": 51,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 2 | StreamBuilder over the users collection | StreamBuilder<QuerySnapshot<Map<String, dynamic>>>(",
+          "characters": 1909
+        },
+        {
+          "pdf_page": 52,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 3 | Each row: its own widget, its own Realtime Database | stream",
+          "characters": 2029
+        },
+        {
+          "pdf_page": 53,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 5 · C O N C E P T | Your Flutter code is not the lock. Security Rules are. | Choose who sends the request, and what it tries to do.",
+          "characters": 1938
+        },
+        {
+          "pdf_page": 54,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 5 | RTDB rules: only status/<uid>, only valid values | Nothing else",
+          "characters": 2074
+        },
+        {
+          "pdf_page": 55,
+          "heading": "TA S K 6 , R E Q U I R E M E N T 6 | Prove the rules, then explain them in your README | Firestore → Rules → Rules Playground README · two sentences each",
+          "characters": 1353
+        },
+        {
+          "pdf_page": 56,
+          "heading": "TA S K 6 · R U L E S | Publish the rules in the console | Do this for both databases, then run the app again.",
+          "characters": 3284
+        },
+        {
+          "pdf_page": 57,
+          "heading": "TA S K 6 · T W O D E V I C E S | Run the app on two devices | A phone + an emulator, or two emulators. Two different accounts.",
+          "characters": 1832
+        },
+        {
+          "pdf_page": 58,
+          "heading": "TA S K 6 · E X P E C T E D R E S U LT | Two devices, two accounts | 9:41",
+          "characters": 1537
+        },
+        {
+          "pdf_page": 59,
+          "heading": "DEMO 6 · RUN IT | Book Buddies + rules | 9:41",
+          "characters": 1133
+        },
+        {
+          "pdf_page": 60,
+          "heading": "★ | B O N U S · TA S K 7 | Chat between buddies",
+          "characters": 216
+        },
+        {
+          "pdf_page": 61,
+          "heading": "BONUS, REQUIREMENT 1 | chatIdFor: sort, then join — same id on both phones | Swap who opens the chat.",
+          "characters": 1595
+        },
+        {
+          "pdf_page": 62,
+          "heading": "BONUS, REQUIREMENTS 2–3 | Newest 50, descending + reverse: true → newest at the | bottom",
+          "characters": 2940
+        },
+        {
+          "pdf_page": 63,
+          "heading": "BONUS, REQUIREMENTS 4–6 | A Form at the bottom, add() without await | add(), not set()",
+          "characters": 1665
+        },
+        {
+          "pdf_page": 64,
+          "heading": "BONUS, REQUIREMENT 7 | Only the two travelers in the chatId may read or write | chatId.split('_')",
+          "characters": 1513
+        },
+        {
+          "pdf_page": 65,
+          "heading": "W AT C H O U T | Common mistakes | Setup, Auth and Firestore — check these first.",
+          "characters": 1108
+        },
+        {
+          "pdf_page": 66,
+          "heading": "W AT C H O U T | Common mistakes | Presence, Travel Buddies and rules — check these first.",
+          "characters": 1097
+        },
+        {
+          "pdf_page": 67,
+          "heading": "WRAP-UP | Today on one slide | Goal Code",
+          "characters": 1225
+        },
+        {
+          "pdf_page": 68,
+          "heading": "▶ | PA R T 2 | Now you build it",
+          "characters": 193
+        },
+        {
+          "pdf_page": 69,
+          "heading": "YO U R T U R N · TA S K 1 | Add Firebase to your project | Open the lab sheet, Task 1. Follow the order.",
+          "characters": 2740
+        },
+        {
+          "pdf_page": 70,
+          "heading": "YO U R T U R N · TA S K 2 | Sign in and create an account with email & password | Open the lab sheet, Task 2.",
+          "characters": 2024
+        },
+        {
+          "pdf_page": 71,
+          "heading": "YO U R T U R N · TA S K 3 | Save the traveler profile in Cloud Firestore | Open the lab sheet, Task 3.",
+          "characters": 1623
+        },
+        {
+          "pdf_page": 72,
+          "heading": "YO U R T U R N · TA S K 4 | Build the My Profile screen, live from Firestore | Open the lab sheet, Task 4.",
+          "characters": 1932
+        },
+        {
+          "pdf_page": 73,
+          "heading": "YO U R T U R N · TA S K 5 | Go online and offline: presence with Realtime Database | Open the lab sheet, Task 5.",
+          "characters": 1582
+        },
+        {
+          "pdf_page": 74,
+          "heading": "YO U R T U R N · TA S K 6 | Travel Buddies: both databases, and real rules | Open the lab sheet, Task 6.",
+          "characters": 2203
+        },
+        {
+          "pdf_page": 75,
+          "heading": "B O N U S · TA S K 7 | Chat between buddies | Only new code, plus the row's onTap.",
+          "characters": 1793
+        },
+        {
+          "pdf_page": 76,
+          "heading": "B E F O R E YO U L E AV E | Checklist | Create account, sign in and sign out all work; a returning traveler skips Sign Up",
+          "characters": 603
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "path": "labs-explain/Lab6_Slides.pdf",
+      "pages": 41,
+      "sha256": "b3ca50ee56fa149e3a2a2f06bc4a47a359f0a68e513b9da77de93b5d02403be8",
+      "extraction": "sources/E6.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "9:41 | Sensor Lab | C S E 4 3 1 · M O B I L E P R O G R A M M I N G · FA L L 2 0 2 6 9:41",
+          "characters": 2574
+        },
+        {
+          "pdf_page": 2,
+          "heading": "WHERE WE'RE GOING | Two new screens, one gesture | 9:41 9:41",
+          "characters": 5682
+        },
+        {
+          "pdf_page": 3,
+          "heading": "T O DAY ' S L A B | Four tasks: Task 2 is the bonus | 1 2 3 4",
+          "characters": 1128
+        },
+        {
+          "pdf_page": 4,
+          "heading": "THE LIVE DEMO | ReadNest gets the same features, with books | Wanderly (you) ReadNest (my demo)",
+          "characters": 1473
+        },
+        {
+          "pdf_page": 5,
+          "heading": "1 | TA S K 1 | Build the Sensor Lab",
+          "characters": 177
+        },
+        {
+          "pdf_page": 6,
+          "heading": "TA S K 1 · T H E S E N S O R S | Accelerometer feels gravity, gyroscope feels rotation | Pick a pose. Which axis reads 9.81?",
+          "characters": 1719
+        },
+        {
+          "pdf_page": 7,
+          "heading": "TA S K 1 · S T R E A M S | A sensor is a Stream: who closes it when you leave? | Choose how the screen listens, then open and leave it.",
+          "characters": 2129
+        },
+        {
+          "pdf_page": 8,
+          "heading": "TA S K 1 · S E T U P | Add sensors_plus, then stop and run again | $ flutter pub add sensors_plus Build fails after adding it? sensors_plus 7 needs newer Android",
+          "characters": 2042
+        },
+        {
+          "pdf_page": 9,
+          "heading": "TA S K 1 , R E Q U I R E M E N T S 1 – 3 | One StreamBuilder per sensor | Press the buttons: what does the first frame show?",
+          "characters": 1791
+        },
+        {
+          "pdf_page": 10,
+          "heading": "TA S K 1 , R E Q U I R E M E N T 4 | A sensors icon in My Profile's AppBar | // ProfileScreen (Lab 5) → AppBar",
+          "characters": 2830
+        },
+        {
+          "pdf_page": 11,
+          "heading": "LIVE DEMO 1 | Sensor Lab on ReadNest | 9:41",
+          "characters": 1029
+        },
+        {
+          "pdf_page": 12,
+          "heading": "YO U R T U R N · TA S K 1 | Build the Sensor Lab screen | Open the lab sheet, Task 1.",
+          "characters": 1883
+        },
+        {
+          "pdf_page": 13,
+          "heading": "2 | TA S K 2 · B O N U S | Calibrate your sensors",
+          "characters": 244
+        },
+        {
+          "pdf_page": 14,
+          "heading": "TA S K 2 · T H E I D E A | Offset = what this phone reads − what it should read | The phone lies still on the table. Run the four steps.",
+          "characters": 1549
+        },
+        {
+          "pdf_page": 15,
+          "heading": "TA S K 2 , R E Q U I R E M E N T 1 | CalibrationStore: three saved doubles | // lib/calibration_store.dart",
+          "characters": 1763
+        },
+        {
+          "pdf_page": 16,
+          "heading": "TA S K 2 , R E Q U I R E M E N T S 2 A N D 4 | Stateful now: offsets from the disk, the stream created once | class _SensorLabScreenState extends State<SensorLabScreen> { StreamBuilder<AccelerometerEvent>(",
+          "characters": 2009
+        },
+        {
+          "pdf_page": 17,
+          "heading": "TA S K 2 , R E Q U I R E M E N T S 3 A N D 5 | 50 samples, but never wait forever | Pick a device and press Calibrate.",
+          "characters": 1907
+        },
+        {
+          "pdf_page": 18,
+          "heading": "LIVE DEMO 2 | Calibrate on a real phone | 9:41",
+          "characters": 1430
+        },
+        {
+          "pdf_page": 19,
+          "heading": "YO U R T U R N · TA S K 2 ( B O N U S ) | Calibrate your sensors | Open the lab sheet, Task 2. A physical phone is strongly recommended.",
+          "characters": 2158
+        },
+        {
+          "pdf_page": 20,
+          "heading": "3 | TA S K 3 | Shake to Surprise Me",
+          "characters": 170
+        },
+        {
+          "pdf_page": 21,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 2 | One number for any pose: the total force | Try each motion, then move the threshold.",
+          "characters": 1888
+        },
+        {
+          "pdf_page": 22,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 1 | This time we react, so we listen() and cancel() ourselves | class _DestinationsScreenState extends State<DestinationsScreen> { Why not StreamBuilder?",
+          "characters": 2058
+        },
+        {
+          "pdf_page": 23,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 3 | Not every shake should open a dialog | Run each case. Which guard stops it?",
+          "characters": 2570
+        },
+        {
+          "pdf_page": 24,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 4 | A random destination in an AlertDialog | Shake, then save it.",
+          "characters": 3384
+        },
+        {
+          "pdf_page": 25,
+          "heading": "TA S K 3 , R E Q U I R E M E N T 5 | Coming back from My Profile? Read the offsets again | person icon · before",
+          "characters": 1234
+        },
+        {
+          "pdf_page": 26,
+          "heading": "LIVE DEMO 3 | Shake for a book | 9:41",
+          "characters": 2228
+        },
+        {
+          "pdf_page": 27,
+          "heading": "YO U R T U R N · TA S K 3 | Shake to Surprise Me | Open the lab sheet, Task 3.",
+          "characters": 2982
+        },
+        {
+          "pdf_page": 28,
+          "heading": "4 | TA S K 4 | Cafes Near You",
+          "characters": 209
+        },
+        {
+          "pdf_page": 29,
+          "heading": "TA S K 4 · T H E I D E A | A position is a guess with a radius | Where is the phone? Compare the three cases.",
+          "characters": 1092
+        },
+        {
+          "pdf_page": 30,
+          "heading": "TA S K 4 , R E Q U I R E M E N T 1 | geolocator + two lines in AndroidManifest.xml | $ flutter pub add geolocator 9:41",
+          "characters": 2173
+        },
+        {
+          "pdf_page": 31,
+          "heading": "TA S K 4 , R E Q U I R E M E N T S 3 – 5 | _determinePosition(): four checks, then the fix | Pick what happens on the phone.",
+          "characters": 1518
+        },
+        {
+          "pdf_page": 32,
+          "heading": "TA S K 4 , R E Q U I R E M E N T 3 | Copy it exactly. Change only the last line | Future<Position> _determinePosition() async {",
+          "characters": 2359
+        },
+        {
+          "pdf_page": 33,
+          "heading": "TA S K 4 , R E Q U I R E M E N T S 2 A N D 4 | A Cafe class, then three fields and one try/catch | lib/cafe.dart",
+          "characters": 2753
+        },
+        {
+          "pdf_page": 34,
+          "heading": "TA S K 4 , R E Q U I R E M E N T 5 | Loading, error, or the list | Open settings only when Settings can fix it.",
+          "characters": 3256
+        },
+        {
+          "pdf_page": 35,
+          "heading": "TA S K 4 , R E Q U I R E M E N T S 6 A N D 7 | Nearest first, and Check In only within 100 m | Drag the blue dot, or use the buttons.",
+          "characters": 3403
+        },
+        {
+          "pdf_page": 36,
+          "heading": "TA S K 4 , R E Q U I R E M E N T 8 · A N D H O W T O T E S T | A cafe icon, and a fake location to test with | E M U L AT O R : T E S T E V E R Y C A S E",
+          "characters": 2038
+        },
+        {
+          "pdf_page": 37,
+          "heading": "LIVE DEMO 4 | Bookshops Near You | 9:41",
+          "characters": 1697
+        },
+        {
+          "pdf_page": 38,
+          "heading": "YO U R T U R N · TA S K 4 | Cafes Near You | Open the lab sheet, Task 4.",
+          "characters": 2673
+        },
+        {
+          "pdf_page": 39,
+          "heading": "W AT C H O U T | Common mistakes | Check these first when something doesn't work.",
+          "characters": 1476
+        },
+        {
+          "pdf_page": 40,
+          "heading": "RECAP | Today on one slide | 1 · Sensor Lab 2 · Calibrate 3 · Shake 4 · Cafes",
+          "characters": 1123
+        },
+        {
+          "pdf_page": 41,
+          "heading": "B E F O R E YO U L E AV E | Check it on a device, then commit | Sensor Lab shows live X Y Z for both sensors, and Waiting... before the first event",
+          "characters": 1946
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "path": "labs-explain/Lab7_Slides.pdf",
+      "pages": 38,
+      "sha256": "2810aa30b34785e386e63962cf1f953a50b19243bee01d2872ae5c2c95f16b35",
+      "extraction": "sources/E7.md",
+      "page_index": [
+        {
+          "pdf_page": 1,
+          "heading": "DE | BU | G",
+          "characters": 3641
+        },
+        {
+          "pdf_page": 2,
+          "heading": "T O DAY ' S L A B | Two parts | 1 2",
+          "characters": 1025
+        },
+        {
+          "pdf_page": 3,
+          "heading": "1 | PA R T 1 | The midterm, solved",
+          "characters": 163
+        },
+        {
+          "pdf_page": 4,
+          "heading": "THE CODE | StudyBuddy: one screen, five parts | Click a part to see its lines.",
+          "characters": 2276
+        },
+        {
+          "pdf_page": 5,
+          "heading": "THE CODE | Lines 1–62: the app, Session, the State | 1 import 'dart:async'; 32",
+          "characters": 3575
+        },
+        {
+          "pdf_page": 6,
+          "heading": "THE CODE | Lines 63–104: build(), AppBar, card, Subject field | 63 @override 84 leading: const Icon(Icons.timer),",
+          "characters": 2927
+        },
+        {
+          "pdf_page": 7,
+          "heading": "THE CODE | Lines 105–143: Minutes field, add button, the list | 105 ), 125 const SizedBox(height: 8),",
+          "characters": 2787
+        },
+        {
+          "pdf_page": 8,
+          "heading": "QUESTION 1 (A) 1.5 marks | Draw the screen after adding Math (30) and Physics (45) | Draw the screen produced by the code after the user has added two sessions: \"Math\" for 30 minutes and \"Physics\" for 45 minutes.",
+          "characters": 1907
+        },
+        {
+          "pdf_page": 9,
+          "heading": "QUESTION 1 (B) 2 marks | Choose the correct answer | Four multiple-choice items, 0.5 mark each.",
+          "characters": 1740
+        },
+        {
+          "pdf_page": 10,
+          "heading": "QUESTION 1 (C) 1.5 marks | \"Chemistry\" + \"abc\", then tap add: what happens? | What does the user see? Do the values shown by lines 85 and 86 change? Explain using line numbers.",
+          "characters": 3677
+        },
+        {
+          "pdf_page": 11,
+          "heading": "QUESTION 1 (C) same question | Why can int.parse on line 58 never crash? | Then explain why int.parse on line 58 can never crash in this app.",
+          "characters": 2431
+        },
+        {
+          "pdf_page": 12,
+          "heading": "QUESTION 1 (D) 1 mark | The State callbacks, in order | 1. From the moment SessionsScreen is created until it first appears. 2. Every minute, because of line 45.",
+          "characters": 2331
+        },
+        {
+          "pdf_page": 13,
+          "heading": "QUESTION 1 (E) 2 marks | No dispose(): what must be released? | Name the objects created in lines 34–40 that must be released, explain in one sentence what goes wrong if they are not, and write dispose().",
+          "characters": 2561
+        },
+        {
+          "pdf_page": 14,
+          "heading": "QUESTION 1 (F ) 2 marks | Part 1: Session.fromJson | Add a Session.fromJson factory constructor to the Session class (lines 20–24).",
+          "characters": 1697
+        },
+        {
+          "pdf_page": 15,
+          "heading": "QUESTION 1 (F ) same question | Part 2: _loadSessions(), and never setState after closing | Send the request, convert the JSON into Session objects, show them. State the line where you call it.",
+          "characters": 2471
+        },
+        {
+          "pdf_page": 16,
+          "heading": "QUESTION 2 (A) 1 mark | _formKey, line 54, and the Next key | Explain the role of _formKey (lines 34 and 90) and of line 54. Then explain what happens when the user presses Next in the Subject field (100–101).",
+          "characters": 3513
+        },
+        {
+          "pdf_page": 17,
+          "heading": "QUESTION 2 (B) 2 marks | Choose the correct answer | Four layout questions, 0.5 mark each.",
+          "characters": 2326
+        },
+        {
+          "pdf_page": 18,
+          "heading": "QUESTION 2 (C) 1 mark | Tap a session → SessionDetailsScreen | Write the onTap code to add to the ListTile (line 131) so it opens SessionDetailsScreen and passes the tapped session.",
+          "characters": 3531
+        },
+        {
+          "pdf_page": 19,
+          "heading": "QUESTION 2 (D) 1 mark | After adding: clear both fields, cursor back to Subject | Write the code you would add or change, and state the line number(s) where each change goes.",
+          "characters": 4149
+        },
+        {
+          "pdf_page": 20,
+          "heading": "QUESTION 2 (E) 1.5 marks | A delete icon on every row | Rewrite the ListTile (131–135) with a delete icon at the end, and explain why the total (line 85) updates automatically.",
+          "characters": 4219
+        },
+        {
+          "pdf_page": 21,
+          "heading": "QUESTION 2 (F ) 0.5 mark | Remove the red DEBUG label | Write the code that removes it and the line number where it goes.",
+          "characters": 2852
+        },
+        {
+          "pdf_page": 22,
+          "heading": "QUESTION 2 (G) 1 mark each | 1 · Where should the data live? | The app must remember the last subject typed and the list of sessions. Choose which storage fits best and state your reason.",
+          "characters": 1662
+        },
+        {
+          "pdf_page": 23,
+          "heading": "QUESTION 2 (G) 1 mark each | 2 · Load it from initState · 3 · Why is the list still empty? | initState() cannot be async. And: _sessions.addAll(list) runs, but the screen still shows an empty list.",
+          "characters": 1872
+        },
+        {
+          "pdf_page": 24,
+          "heading": "2 | PA R T 2 | Animations",
+          "characters": 255
+        },
+        {
+          "pdf_page": 25,
+          "heading": "W H Y A N I M AT E | Motion explains what just changed | Press the same button on both phones.",
+          "characters": 2533
+        },
+        {
+          "pdf_page": 26,
+          "heading": "T H E T W O C H O I C E S I N E V E RY A N I M AT I O N | How long (Duration) and how it moves (Curve) | Pick a curve and press Play.",
+          "characters": 1288
+        },
+        {
+          "pdf_page": 27,
+          "heading": "T W O FA M I L I E S | Implicit: change a value · Explicit: drive a controller | Implicit animations Explicit animations",
+          "characters": 1141
+        },
+        {
+          "pdf_page": 28,
+          "heading": "IMPLICIT · 1 | AnimatedContainer animates every change | Tap the box. Change the curve.",
+          "characters": 1188
+        },
+        {
+          "pdf_page": 29,
+          "heading": "IMPLICIT · 2 | Same idea, one property each | Each button flips one value inside setState.",
+          "characters": 1709
+        },
+        {
+          "pdf_page": 30,
+          "heading": "IMPLICIT · 3 | AnimatedSwitcher: animate from one widget to another | Tap the heart. Then try it without the key.",
+          "characters": 1079
+        },
+        {
+          "pdf_page": 31,
+          "heading": "IMPLICIT · 4 | TweenAnimationBuilder: animate your own value | Add a session: the total counts up.",
+          "characters": 2501
+        },
+        {
+          "pdf_page": 32,
+          "heading": "IMPLICIT · 5 | Hero: one widget flies from one screen to the next | Tap a destination.",
+          "characters": 2147
+        },
+        {
+          "pdf_page": 33,
+          "heading": "EXPLICIT | AnimationController: a value from 0 to 1 that you drive | Press the buttons and watch the three numbers.",
+          "characters": 1423
+        },
+        {
+          "pdf_page": 34,
+          "heading": "EXPLICIT | Three rules every controller needs | 1 2 3",
+          "characters": 1503
+        },
+        {
+          "pdf_page": 35,
+          "heading": "YO U R A P P | Where could Wanderly move? | Ideas only: pick one of these, or your own.",
+          "characters": 1489
+        },
+        {
+          "pdf_page": 36,
+          "heading": "YO U R T U R N · L A B W O R K | Add animation wherever you want in Wanderly | 9:41",
+          "characters": 2874
+        },
+        {
+          "pdf_page": 37,
+          "heading": "W AT C H O U T | Common mistakes | Check these first when an animation doesn't run.",
+          "characters": 1316
+        },
+        {
+          "pdf_page": 38,
+          "heading": "T H AT ' S T H E L A B | Midterm reviewed. Now make it move. | 9:41",
+          "characters": 2472
+        }
+      ]
+    }
+  ]
+}
